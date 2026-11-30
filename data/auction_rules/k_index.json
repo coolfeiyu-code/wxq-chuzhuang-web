@@ -1,0 +1,188 @@
+{
+  "version": "spec-v1.0",
+  "version_tag": "v1.10.1",
+  "balance": "2026-10-22",
+  "systems": [
+    {
+      "id": "河洛古币",
+      "factions": [
+        "河洛"
+      ],
+      "confidence": "确定",
+      "evidence": "实证",
+      "gates": [
+        {
+          "n": 2,
+          "talent": "循环往复",
+          "tier": "生死",
+          "conflicts": [
+            "C-01"
+          ]
+        },
+        {
+          "n": 4,
+          "talent": "好戏连台",
+          "tier": "质变"
+        },
+        {
+          "n": 4,
+          "talent": "馈赠传承",
+          "tier": "质变",
+          "note": "草根铠",
+          "scope": "草根铠"
+        }
+      ]
+    },
+    {
+      "id": "日落海整备",
+      "factions": [
+        "日落海"
+      ],
+      "confidence": "确定",
+      "evidence": "实证",
+      "gates": [
+        {
+          "n": 7,
+          "talent": "共鸣核心",
+          "tier": "质变",
+          "conflicts": [
+            "C-06"
+          ]
+        },
+        {
+          "n": 2,
+          "talent": "养精蓄锐",
+          "tier": "质变"
+        }
+      ]
+    },
+    {
+      "id": "大河图腾",
+      "factions": [
+        "大河流域",
+        "大河"
+      ],
+      "confidence": "确定",
+      "evidence": "实证",
+      "gates": [
+        {
+          "n": 3,
+          "talent": "神机",
+          "tier": "质变",
+          "conflicts": [
+            "C-02"
+          ]
+        },
+        {
+          "n": 6,
+          "talent": "图腾长歌",
+          "tier": "生死",
+          "conflicts": [
+            "C-02",
+            "C-04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "无阵营囤牌",
+      "factions": [
+        "无阵营"
+      ],
+      "confidence": "确定",
+      "evidence": "实证",
+      "gates": [
+        {
+          "n": 1,
+          "talent": "游侠茶馆",
+          "tier": "质变"
+        },
+        {
+          "n": 4,
+          "talent": "无中生有",
+          "tier": "生死"
+        }
+      ]
+    },
+    {
+      "id": "草根牺牲",
+      "factions": [],
+      "confidence": "确定",
+      "evidence": "实证",
+      "infer_from_faction": false,
+      "gates": [
+        {
+          "n": 4,
+          "talent": "馈赠传承",
+          "tier": "生死"
+        }
+      ]
+    },
+    {
+      "id": "召唤序列",
+      "factions": [],
+      "confidence": "确定",
+      "evidence": "实证",
+      "infer_from_faction": false,
+      "gates": [
+        {
+          "n": 2,
+          "talent": "同气连枝",
+          "tier": "生死"
+        }
+      ]
+    },
+    {
+      "id": "三分登场",
+      "factions": [
+        "三分之地",
+        "三分"
+      ],
+      "confidence": "推演",
+      "evidence": "推演",
+      "gates": [
+        {
+          "n": 3,
+          "talent": "进击战歌",
+          "tier": "质变"
+        },
+        {
+          "n": 4,
+          "talent": "频频登场",
+          "tier": "质变"
+        }
+      ]
+    },
+    {
+      "id": "逐鹿战术",
+      "factions": [
+        "逐鹿"
+      ],
+      "confidence": "推演",
+      "evidence": "推演",
+      "gates": [
+        {
+          "n": 6,
+          "talent": "兵法大成",
+          "tier": "质变"
+        },
+        {
+          "n": 7,
+          "talent": "破盾反阵",
+          "tier": "质变"
+        }
+      ]
+    }
+  ],
+  "generic": [
+    {
+      "id": "通用收尾",
+      "n": 8,
+      "talent": "前仆后继",
+      "tier": "生死",
+      "confidence": "确定",
+      "evidence": "实证",
+      "note": "有潮汐/有逐鹿不要抢"
+    }
+  ]
+}

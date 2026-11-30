@@ -1,0 +1,1334 @@
+{
+  "version": "v261106a",
+  "window": "最近7天",
+  "fetched_at": "2026-11-10 15:55",
+  "sort": "count",
+  "heroes": [
+    {
+      "name": "李信",
+      "hero_id": "5071",
+      "faction": "河洛",
+      "tier": "4阶",
+      "portrait": "assets/portraits/5071.png",
+      "talents": [
+        {
+          "id": "636220",
+          "name": "暴君归来",
+          "count": 1733,
+          "avg_place": 3.3676,
+          "first_rate": 0.1691,
+          "top3_rate": 0.5349,
+          "icon": "assets/talents/636220.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/d476e8c9b119a6f869bab7028b64f32e.png"
+        },
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 1094,
+          "avg_place": 3.1399,
+          "first_rate": 0.2176,
+          "top3_rate": 0.5859,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1088,
+          "avg_place": 3.4246,
+          "first_rate": 0.1388,
+          "top3_rate": 0.5156,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "李白",
+      "hero_id": "1311",
+      "faction": "河洛",
+      "tier": "4阶",
+      "portrait": "assets/portraits/1311.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 2667,
+          "avg_place": 3.2835,
+          "first_rate": 0.2092,
+          "top3_rate": 0.5591,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "636220",
+          "name": "暴君归来",
+          "count": 2100,
+          "avg_place": 3.3824,
+          "first_rate": 0.2243,
+          "top3_rate": 0.5262,
+          "icon": "assets/talents/636220.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/d476e8c9b119a6f869bab7028b64f32e.png"
+        },
+        {
+          "id": "614007",
+          "name": "王牌部队",
+          "count": 1931,
+          "avg_place": 3.3076,
+          "first_rate": 0.2657,
+          "top3_rate": 0.5391,
+          "icon": "assets/talents/614007.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a26611c135f7276eb5f86f300ae2f81a.png"
+        }
+      ]
+    },
+    {
+      "name": "狄仁杰",
+      "hero_id": "1331",
+      "faction": "河洛",
+      "tier": "3阶",
+      "portrait": "assets/portraits/1331.png",
+      "talents": [
+        {
+          "id": "634032",
+          "name": "破败神威",
+          "count": 261,
+          "avg_place": 3.6092,
+          "first_rate": 0.1839,
+          "top3_rate": 0.4598,
+          "icon": "assets/talents/634032.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ead3e11b38c7a4ee34b2216a5222c246.png"
+        },
+        {
+          "id": "646017",
+          "name": "末世",
+          "count": 247,
+          "avg_place": 3.5709,
+          "first_rate": 0.1862,
+          "top3_rate": 0.4777,
+          "icon": "assets/talents/646017.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b912a3a7551267d85f2c578230982ef2.png"
+        },
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 187,
+          "avg_place": 3.1711,
+          "first_rate": 0.2299,
+          "top3_rate": 0.5775,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        }
+      ]
+    },
+    {
+      "name": "敖隐",
+      "hero_id": "5191",
+      "faction": "大河流域",
+      "tier": "5阶",
+      "portrait": "assets/portraits/5191.png",
+      "talents": [
+        {
+          "id": "636511",
+          "name": "虚妄转生",
+          "count": 745,
+          "avg_place": 3.3074,
+          "first_rate": 0.1262,
+          "top3_rate": 0.5544,
+          "icon": "assets/talents/636511.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/4d8468ac796db87192b468a949c58e71.png"
+        },
+        {
+          "id": "636513",
+          "name": "灵祭升华",
+          "count": 658,
+          "avg_place": 3.497,
+          "first_rate": 0.1337,
+          "top3_rate": 0.4985,
+          "icon": "assets/talents/636513.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/08ad843d5a0ce85eaa8b6907046fbe96.png"
+        },
+        {
+          "id": "634030",
+          "name": "战略中枢",
+          "count": 626,
+          "avg_place": 3.3754,
+          "first_rate": 0.1534,
+          "top3_rate": 0.5447,
+          "icon": "assets/talents/634030.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a8b2f6dbe605d71faf317e942f5067cf.png"
+        }
+      ]
+    },
+    {
+      "name": "公孙离",
+      "hero_id": "1991",
+      "faction": "大河流域",
+      "tier": "2阶",
+      "portrait": "assets/portraits/1991.png",
+      "talents": [
+        {
+          "id": "634032",
+          "name": "破败神威",
+          "count": 1865,
+          "avg_place": 2.8826,
+          "first_rate": 0.163,
+          "top3_rate": 0.6804,
+          "icon": "assets/talents/634032.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ead3e11b38c7a4ee34b2216a5222c246.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1650,
+          "avg_place": 2.8727,
+          "first_rate": 0.1655,
+          "top3_rate": 0.6824,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "646017",
+          "name": "末世",
+          "count": 1406,
+          "avg_place": 3.0021,
+          "first_rate": 0.1245,
+          "top3_rate": 0.6622,
+          "icon": "assets/talents/646017.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b912a3a7551267d85f2c578230982ef2.png"
+        }
+      ]
+    },
+    {
+      "name": "蒙恬",
+      "hero_id": "5271",
+      "faction": "逐鹿",
+      "tier": "2阶",
+      "portrait": "assets/portraits/5271.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 742,
+          "avg_place": 3.3895,
+          "first_rate": 0.1375,
+          "top3_rate": 0.5323,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 653,
+          "avg_place": 3.3216,
+          "first_rate": 0.1072,
+          "top3_rate": 0.5681,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "636411",
+          "name": "罡气护体",
+          "count": 643,
+          "avg_place": 3.2986,
+          "first_rate": 0.1695,
+          "top3_rate": 0.5552,
+          "icon": "assets/talents/636411.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e2a36a2d0c92682ba8e805e69ac6f7fa.png"
+        }
+      ]
+    },
+    {
+      "name": "芈月",
+      "hero_id": "1211",
+      "faction": "逐鹿",
+      "tier": "2阶",
+      "portrait": "assets/portraits/1211.png",
+      "talents": [
+        {
+          "id": "636402",
+          "name": "意外之财",
+          "count": 2772,
+          "avg_place": 3.5043,
+          "first_rate": 0.167,
+          "top3_rate": 0.4953,
+          "icon": "assets/talents/636402.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/03f2e5670f933db1b5761a4be17e64fc.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 2770,
+          "avg_place": 3.2838,
+          "first_rate": 0.17,
+          "top3_rate": 0.5599,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "636406",
+          "name": "复现",
+          "count": 2626,
+          "avg_place": 3.5655,
+          "first_rate": 0.1371,
+          "top3_rate": 0.4859,
+          "icon": "assets/talents/636406.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/430fc8e2fb4850b7eb744427de24ee2a.png"
+        }
+      ]
+    },
+    {
+      "name": "诸葛亮",
+      "hero_id": "1901",
+      "faction": "三分之地",
+      "tier": "4阶",
+      "portrait": "assets/portraits/1901.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1182,
+          "avg_place": 2.6134,
+          "first_rate": 0.3393,
+          "top3_rate": 0.7166,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "636316",
+          "name": "挂帅上阵",
+          "count": 947,
+          "avg_place": 2.6737,
+          "first_rate": 0.3559,
+          "top3_rate": 0.6758,
+          "icon": "assets/talents/636316.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a5b1dd54a5c2ba694692abfa2fdf85ef.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 926,
+          "avg_place": 2.9935,
+          "first_rate": 0.2613,
+          "top3_rate": 0.6166,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        }
+      ]
+    },
+    {
+      "name": "周瑜",
+      "hero_id": "1241",
+      "faction": "三分之地",
+      "tier": "5阶",
+      "portrait": "assets/portraits/1241.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1867,
+          "avg_place": 2.8484,
+          "first_rate": 0.353,
+          "top3_rate": 0.6433,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 1557,
+          "avg_place": 3.104,
+          "first_rate": 0.2665,
+          "top3_rate": 0.5825,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 1421,
+          "avg_place": 3.4363,
+          "first_rate": 0.2357,
+          "top3_rate": 0.5018,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        }
+      ]
+    },
+    {
+      "name": "赵云",
+      "hero_id": "1071",
+      "faction": "三分之地",
+      "tier": "2阶",
+      "portrait": "assets/portraits/1071.png",
+      "talents": [
+        {
+          "id": "636306",
+          "name": "一身是胆",
+          "count": 548,
+          "avg_place": 3.8266,
+          "first_rate": 0.0821,
+          "top3_rate": 0.4106,
+          "icon": "assets/talents/636306.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/58f9d25ee3085f3d8dab490292cc6d53.png"
+        },
+        {
+          "id": "636304",
+          "name": "乐善好施",
+          "count": 344,
+          "avg_place": 3.8663,
+          "first_rate": 0.0988,
+          "top3_rate": 0.4041,
+          "icon": "assets/talents/636304.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5cae30c6b79af06456b9458fa80ba446.png"
+        },
+        {
+          "id": "636316",
+          "name": "挂帅上阵",
+          "count": 331,
+          "avg_place": 3.8429,
+          "first_rate": 0.0876,
+          "top3_rate": 0.3837,
+          "icon": "assets/talents/636316.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a5b1dd54a5c2ba694692abfa2fdf85ef.png"
+        }
+      ]
+    },
+    {
+      "name": "海诺",
+      "hero_id": "5631",
+      "faction": "日落海",
+      "tier": "5阶",
+      "portrait": "assets/portraits/5631.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1548,
+          "avg_place": 3.4386,
+          "first_rate": 0.2435,
+          "top3_rate": 0.5097,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "636104",
+          "name": "能量汲取",
+          "count": 1361,
+          "avg_place": 3.299,
+          "first_rate": 0.2292,
+          "top3_rate": 0.5224,
+          "icon": "assets/talents/636104.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/64da45fb0b891bb2b996c6b87e699bda.png"
+        },
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 1044,
+          "avg_place": 3.8755,
+          "first_rate": 0.1437,
+          "top3_rate": 0.4033,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        }
+      ]
+    },
+    {
+      "name": "姜子牙",
+      "hero_id": "1481",
+      "faction": "无阵营",
+      "tier": "5阶",
+      "portrait": "assets/portraits/1481.png",
+      "talents": [
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 2171,
+          "avg_place": 3.6025,
+          "first_rate": 0.187,
+          "top3_rate": 0.4648,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 2170,
+          "avg_place": 3.2488,
+          "first_rate": 0.2415,
+          "top3_rate": 0.5488,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 2015,
+          "avg_place": 3.271,
+          "first_rate": 0.2739,
+          "top3_rate": 0.5553,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "海月",
+      "hero_id": "5211",
+      "faction": "无阵营",
+      "tier": "5阶",
+      "portrait": "assets/portraits/5211.png",
+      "talents": [
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 2310,
+          "avg_place": 3.3545,
+          "first_rate": 0.1823,
+          "top3_rate": 0.5294,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 2160,
+          "avg_place": 3.2301,
+          "first_rate": 0.2051,
+          "top3_rate": 0.5542,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1648,
+          "avg_place": 3.0121,
+          "first_rate": 0.2403,
+          "top3_rate": 0.6117,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "花木兰",
+      "hero_id": "1541",
+      "faction": "河洛",
+      "tier": "5阶",
+      "portrait": "assets/portraits/1541.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 2981,
+          "avg_place": 3.1543,
+          "first_rate": 0.218,
+          "top3_rate": 0.5877,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "636220",
+          "name": "暴君归来",
+          "count": 2654,
+          "avg_place": 3.162,
+          "first_rate": 0.234,
+          "top3_rate": 0.5852,
+          "icon": "assets/talents/636220.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/d476e8c9b119a6f869bab7028b64f32e.png"
+        },
+        {
+          "id": "614007",
+          "name": "王牌部队",
+          "count": 2228,
+          "avg_place": 3.219,
+          "first_rate": 0.2675,
+          "top3_rate": 0.5588,
+          "icon": "assets/talents/614007.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a26611c135f7276eb5f86f300ae2f81a.png"
+        }
+      ]
+    },
+    {
+      "name": "司空震",
+      "hero_id": "5371",
+      "faction": "河洛",
+      "tier": "5阶",
+      "portrait": "assets/portraits/5371.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1542,
+          "avg_place": 3.3119,
+          "first_rate": 0.273,
+          "top3_rate": 0.5396,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 1250,
+          "avg_place": 3.8424,
+          "first_rate": 0.1752,
+          "top3_rate": 0.3984,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 1224,
+          "avg_place": 3.3415,
+          "first_rate": 0.2451,
+          "top3_rate": 0.5155,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        }
+      ]
+    },
+    {
+      "name": "沈梦溪",
+      "hero_id": "3121",
+      "faction": "河洛",
+      "tier": "2阶",
+      "portrait": "assets/portraits/3121.png",
+      "talents": [
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 584,
+          "avg_place": 3.0154,
+          "first_rate": 0.1473,
+          "top3_rate": 0.6541,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 461,
+          "avg_place": 3.0152,
+          "first_rate": 0.1453,
+          "top3_rate": 0.6616,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 362,
+          "avg_place": 3.4669,
+          "first_rate": 0.0829,
+          "top3_rate": 0.5193,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        }
+      ]
+    },
+    {
+      "name": "百里玄策",
+      "hero_id": "1951",
+      "faction": "河洛",
+      "tier": "2阶",
+      "portrait": "assets/portraits/1951.png",
+      "talents": [
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 133,
+          "avg_place": 3.3008,
+          "first_rate": 0.1579,
+          "top3_rate": 0.5564,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 106,
+          "avg_place": 3.6887,
+          "first_rate": 0.1038,
+          "top3_rate": 0.4528,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "623002",
+          "name": "复印机",
+          "count": 103,
+          "avg_place": 3.8641,
+          "first_rate": 0.0485,
+          "top3_rate": 0.3883,
+          "icon": "assets/talents/623002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/3c3d61ddf7268e2d245138fcf5ce384e.png"
+        }
+      ]
+    },
+    {
+      "name": "百里守约",
+      "hero_id": "1961",
+      "faction": "河洛",
+      "tier": "2阶",
+      "portrait": "assets/portraits/1961.png",
+      "talents": [
+        {
+          "id": "63700801",
+          "name": "崛起",
+          "count": 459,
+          "avg_place": 3.0153,
+          "first_rate": 0.1351,
+          "top3_rate": 0.658,
+          "icon": "assets/talents/63700801.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e98ebedc230de729d6033305c859b0f5.png"
+        },
+        {
+          "id": "637008",
+          "name": "双生突袭",
+          "count": 407,
+          "avg_place": 2.9287,
+          "first_rate": 0.1376,
+          "top3_rate": 0.683,
+          "icon": "assets/talents/637008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/c8ba73c3f49e179733dd9633a99a437a.png"
+        },
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 144,
+          "avg_place": 3.3611,
+          "first_rate": 0.0972,
+          "top3_rate": 0.5694,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        }
+      ]
+    },
+    {
+      "name": "东皇太一",
+      "hero_id": "1871",
+      "faction": "大河流域",
+      "tier": "5阶",
+      "portrait": "assets/portraits/1871.png",
+      "talents": [
+        {
+          "id": "634030",
+          "name": "战略中枢",
+          "count": 1235,
+          "avg_place": 3.2089,
+          "first_rate": 0.1814,
+          "top3_rate": 0.587,
+          "icon": "assets/talents/634030.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a8b2f6dbe605d71faf317e942f5067cf.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 1036,
+          "avg_place": 3.5396,
+          "first_rate": 0.1351,
+          "top3_rate": 0.4778,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "636511",
+          "name": "虚妄转生",
+          "count": 1025,
+          "avg_place": 3.2732,
+          "first_rate": 0.1424,
+          "top3_rate": 0.562,
+          "icon": "assets/talents/636511.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/4d8468ac796db87192b468a949c58e71.png"
+        }
+      ]
+    },
+    {
+      "name": "刘邦",
+      "hero_id": "1491",
+      "faction": "大河流域",
+      "tier": "4阶",
+      "portrait": "assets/portraits/1491.png",
+      "talents": [
+        {
+          "id": "636511",
+          "name": "虚妄转生",
+          "count": 404,
+          "avg_place": 3.0842,
+          "first_rate": 0.2005,
+          "top3_rate": 0.6163,
+          "icon": "assets/talents/636511.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/4d8468ac796db87192b468a949c58e71.png"
+        },
+        {
+          "id": "646017",
+          "name": "末世",
+          "count": 238,
+          "avg_place": 3.1303,
+          "first_rate": 0.2437,
+          "top3_rate": 0.5882,
+          "icon": "assets/talents/646017.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b912a3a7551267d85f2c578230982ef2.png"
+        },
+        {
+          "id": "634032",
+          "name": "破败神威",
+          "count": 221,
+          "avg_place": 3.5475,
+          "first_rate": 0.1312,
+          "top3_rate": 0.4977,
+          "icon": "assets/talents/634032.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ead3e11b38c7a4ee34b2216a5222c246.png"
+        }
+      ]
+    },
+    {
+      "name": "韩信",
+      "hero_id": "1501",
+      "faction": "大河流域",
+      "tier": "4阶",
+      "portrait": "assets/portraits/1501.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 475,
+          "avg_place": 3.2611,
+          "first_rate": 0.1453,
+          "top3_rate": 0.5642,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "634030",
+          "name": "战略中枢",
+          "count": 470,
+          "avg_place": 3.4851,
+          "first_rate": 0.1021,
+          "top3_rate": 0.5191,
+          "icon": "assets/talents/634030.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a8b2f6dbe605d71faf317e942f5067cf.png"
+        },
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 443,
+          "avg_place": 3.2212,
+          "first_rate": 0.167,
+          "top3_rate": 0.5982,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        }
+      ]
+    },
+    {
+      "name": "嬴政",
+      "hero_id": "1101",
+      "faction": "逐鹿",
+      "tier": "4阶",
+      "portrait": "assets/portraits/1101.png",
+      "talents": [
+        {
+          "id": "637018",
+          "name": "帝临",
+          "count": 2462,
+          "avg_place": 3.2043,
+          "first_rate": 0.275,
+          "top3_rate": 0.5569,
+          "icon": "assets/talents/637018.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/537b02e3367af6afc59e62fe779f5395.png"
+        },
+        {
+          "id": "636402",
+          "name": "意外之财",
+          "count": 1739,
+          "avg_place": 3.291,
+          "first_rate": 0.2064,
+          "top3_rate": 0.5555,
+          "icon": "assets/talents/636402.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/03f2e5670f933db1b5761a4be17e64fc.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1637,
+          "avg_place": 3.0629,
+          "first_rate": 0.2162,
+          "top3_rate": 0.6316,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "廉颇",
+      "hero_id": "1051",
+      "faction": "逐鹿",
+      "tier": "2阶",
+      "portrait": "assets/portraits/1051.png",
+      "talents": [
+        {
+          "id": "636411",
+          "name": "罡气护体",
+          "count": 151,
+          "avg_place": 4.0066,
+          "first_rate": 0.0795,
+          "top3_rate": 0.3642,
+          "icon": "assets/talents/636411.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/e2a36a2d0c92682ba8e805e69ac6f7fa.png"
+        },
+        {
+          "id": "636406",
+          "name": "复现",
+          "count": 84,
+          "avg_place": 4.2024,
+          "first_rate": 0.0238,
+          "top3_rate": 0.2976,
+          "icon": "assets/talents/636406.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/430fc8e2fb4850b7eb744427de24ee2a.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 80,
+          "avg_place": 3.675,
+          "first_rate": 0.0875,
+          "top3_rate": 0.425,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "曜",
+      "hero_id": "5221",
+      "faction": "逐鹿",
+      "tier": "1阶",
+      "portrait": "assets/portraits/5221.png",
+      "talents": [
+        {
+          "id": "637011",
+          "name": "逐星",
+          "count": 268,
+          "avg_place": 3.653,
+          "first_rate": 0.1679,
+          "top3_rate": 0.4552,
+          "icon": "assets/talents/637011.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/58b92f8abed1a085f63bb3336895b021.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 120,
+          "avg_place": 4.0,
+          "first_rate": 0.0833,
+          "top3_rate": 0.35,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "623002",
+          "name": "复印机",
+          "count": 107,
+          "avg_place": 4.4953,
+          "first_rate": 0.0187,
+          "top3_rate": 0.243,
+          "icon": "assets/talents/623002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/3c3d61ddf7268e2d245138fcf5ce384e.png"
+        }
+      ]
+    },
+    {
+      "name": "蒙犽",
+      "hero_id": "5241",
+      "faction": "逐鹿",
+      "tier": "4阶",
+      "portrait": "assets/portraits/5241.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1008,
+          "avg_place": 3.4901,
+          "first_rate": 0.1438,
+          "top3_rate": 0.5218,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "636402",
+          "name": "意外之财",
+          "count": 999,
+          "avg_place": 3.8228,
+          "first_rate": 0.1201,
+          "top3_rate": 0.4194,
+          "icon": "assets/talents/636402.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/03f2e5670f933db1b5761a4be17e64fc.png"
+        },
+        {
+          "id": "636406",
+          "name": "复现",
+          "count": 929,
+          "avg_place": 3.8159,
+          "first_rate": 0.1066,
+          "top3_rate": 0.422,
+          "icon": "assets/talents/636406.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/430fc8e2fb4850b7eb744427de24ee2a.png"
+        }
+      ]
+    },
+    {
+      "name": "镜",
+      "hero_id": "5311",
+      "faction": "逐鹿",
+      "tier": "3阶",
+      "portrait": "assets/portraits/5311.png",
+      "talents": [
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 344,
+          "avg_place": 3.4186,
+          "first_rate": 0.1163,
+          "top3_rate": 0.5029,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 334,
+          "avg_place": 3.3204,
+          "first_rate": 0.1737,
+          "top3_rate": 0.524,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 317,
+          "avg_place": 3.1924,
+          "first_rate": 0.2114,
+          "top3_rate": 0.5678,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        }
+      ]
+    },
+    {
+      "name": "吕布",
+      "hero_id": "1231",
+      "faction": "三分之地",
+      "tier": "5阶",
+      "portrait": "assets/portraits/1231.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 3131,
+          "avg_place": 2.4548,
+          "first_rate": 0.39,
+          "top3_rate": 0.7419,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 2986,
+          "avg_place": 2.7659,
+          "first_rate": 0.2867,
+          "top3_rate": 0.6752,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 2545,
+          "avg_place": 2.9214,
+          "first_rate": 0.2829,
+          "top3_rate": 0.6291,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        }
+      ]
+    },
+    {
+      "name": "貂蝉",
+      "hero_id": "1411",
+      "faction": "三分之地",
+      "tier": "3阶",
+      "portrait": "assets/portraits/1411.png",
+      "talents": [
+        {
+          "id": "636304",
+          "name": "乐善好施",
+          "count": 2466,
+          "avg_place": 2.9951,
+          "first_rate": 0.3167,
+          "top3_rate": 0.6014,
+          "icon": "assets/talents/636304.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/5cae30c6b79af06456b9458fa80ba446.png"
+        },
+        {
+          "id": "636316",
+          "name": "挂帅上阵",
+          "count": 2357,
+          "avg_place": 3.0666,
+          "first_rate": 0.2953,
+          "top3_rate": 0.5766,
+          "icon": "assets/talents/636316.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/a5b1dd54a5c2ba694692abfa2fdf85ef.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 2252,
+          "avg_place": 2.742,
+          "first_rate": 0.3521,
+          "top3_rate": 0.663,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "马超",
+      "hero_id": "5181",
+      "faction": "三分之地",
+      "tier": "3阶",
+      "portrait": "assets/portraits/5181.png",
+      "talents": [
+        {
+          "id": "636310",
+          "name": "勇冠三军",
+          "count": 212,
+          "avg_place": 3.7689,
+          "first_rate": 0.0425,
+          "top3_rate": 0.4292,
+          "icon": "assets/talents/636310.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/ab7b2a60d689733cbf30c421eef3966a.png"
+        },
+        {
+          "id": "636309",
+          "name": "怒涛",
+          "count": 189,
+          "avg_place": 3.2804,
+          "first_rate": 0.0899,
+          "top3_rate": 0.5714,
+          "icon": "assets/talents/636309.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/9b8d3eca48b558c746084788c24ffe1a.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 181,
+          "avg_place": 3.3425,
+          "first_rate": 0.116,
+          "top3_rate": 0.5525,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "露娜",
+      "hero_id": "1461",
+      "faction": "日落海",
+      "tier": "5阶",
+      "portrait": "assets/portraits/1461.png",
+      "talents": [
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 3176,
+          "avg_place": 2.9978,
+          "first_rate": 0.2947,
+          "top3_rate": 0.6162,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 2224,
+          "avg_place": 3.2068,
+          "first_rate": 0.2379,
+          "top3_rate": 0.554,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 2064,
+          "avg_place": 3.5029,
+          "first_rate": 0.1972,
+          "top3_rate": 0.4947,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        }
+      ]
+    },
+    {
+      "name": "艾琳",
+      "hero_id": "3551",
+      "faction": "日落海",
+      "tier": "4阶",
+      "portrait": "assets/portraits/3551.png",
+      "talents": [
+        {
+          "id": "636104",
+          "name": "能量汲取",
+          "count": 1284,
+          "avg_place": 2.8045,
+          "first_rate": 0.2204,
+          "top3_rate": 0.6908,
+          "icon": "assets/talents/636104.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/64da45fb0b891bb2b996c6b87e699bda.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 680,
+          "avg_place": 2.7529,
+          "first_rate": 0.2324,
+          "top3_rate": 0.7147,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "646017",
+          "name": "末世",
+          "count": 648,
+          "avg_place": 3.4059,
+          "first_rate": 0.2191,
+          "top3_rate": 0.4923,
+          "icon": "assets/talents/646017.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/b912a3a7551267d85f2c578230982ef2.png"
+        }
+      ]
+    },
+    {
+      "name": "安琪拉",
+      "hero_id": "1421",
+      "faction": "日落海",
+      "tier": "3阶",
+      "portrait": "assets/portraits/1421.png",
+      "talents": [
+        {
+          "id": "636108",
+          "name": "双重分配",
+          "count": 609,
+          "avg_place": 3.6158,
+          "first_rate": 0.0903,
+          "top3_rate": 0.4581,
+          "icon": "assets/talents/636108.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/8334d1741b8a4a4412213cdf10aa8d73.png"
+        },
+        {
+          "id": "636104",
+          "name": "能量汲取",
+          "count": 583,
+          "avg_place": 3.7959,
+          "first_rate": 0.1184,
+          "top3_rate": 0.3825,
+          "icon": "assets/talents/636104.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/64da45fb0b891bb2b996c6b87e699bda.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 581,
+          "avg_place": 3.296,
+          "first_rate": 0.1652,
+          "top3_rate": 0.5542,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        }
+      ]
+    },
+    {
+      "name": "雅典娜",
+      "hero_id": "1831",
+      "faction": "日落海",
+      "tier": "4阶",
+      "portrait": "assets/portraits/1831.png",
+      "talents": [
+        {
+          "id": "636104",
+          "name": "能量汲取",
+          "count": 1445,
+          "avg_place": 3.1183,
+          "first_rate": 0.1848,
+          "top3_rate": 0.5952,
+          "icon": "assets/talents/636104.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/64da45fb0b891bb2b996c6b87e699bda.png"
+        },
+        {
+          "id": "635046",
+          "name": "点兵点将",
+          "count": 1112,
+          "avg_place": 3.0872,
+          "first_rate": 0.179,
+          "top3_rate": 0.6115,
+          "icon": "assets/talents/635046.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/07829b3815c1dc7ed3d4aa79fc965920.png"
+        },
+        {
+          "id": "636108",
+          "name": "双重分配",
+          "count": 977,
+          "avg_place": 3.3603,
+          "first_rate": 0.1208,
+          "top3_rate": 0.5343,
+          "icon": "assets/talents/636108.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/8334d1741b8a4a4412213cdf10aa8d73.png"
+        }
+      ]
+    },
+    {
+      "name": "杨玉环",
+      "hero_id": "1761",
+      "faction": "无阵营",
+      "tier": "5阶",
+      "portrait": "assets/portraits/1761.png",
+      "talents": [
+        {
+          "id": "671008",
+          "name": "拾荒者",
+          "count": 1115,
+          "avg_place": 3.6439,
+          "first_rate": 0.1399,
+          "top3_rate": 0.4448,
+          "icon": "assets/talents/671008.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/eac097c1906cc8042d454e9d569d43c9.png"
+        },
+        {
+          "id": "615002",
+          "name": "紧急救援",
+          "count": 1107,
+          "avg_place": 3.5565,
+          "first_rate": 0.1436,
+          "top3_rate": 0.4842,
+          "icon": "assets/talents/615002.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/0cb57eea09ec2cf65270ffc896a96f46.png"
+        },
+        {
+          "id": "633020",
+          "name": "全副武装",
+          "count": 847,
+          "avg_place": 3.2527,
+          "first_rate": 0.2102,
+          "top3_rate": 0.5561,
+          "icon": "assets/talents/633020.png",
+          "icon_remote": "https://game-os-cos.kohsocialapp.qq.com/manage/custom_os_talent_auto/7977d831e698465a99f90a184fa4d869.png"
+        }
+      ]
+    }
+  ]
+}

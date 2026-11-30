@@ -1,0 +1,1068 @@
+{
+  "fetched_at": "2026-11-10 15:55",
+  "timezone": "Asia/Shanghai",
+  "source": "https://api.datatft.com/wzwxq/lineups/search",
+  "page": "https://www.datawxq.com/lineups",
+  "gameType": "2",
+  "gameTypeLabel": "万象大赛",
+  "time": 7,
+  "window": "最近7天",
+  "game_version": "v261106a",
+  "groupingMode": "rosterSimilarity",
+  "sortBy": "appearanceRate",
+  "minimumCount": 50,
+  "sampleCount": 178102,
+  "total": 34,
+  "lineups": [
+    {
+      "rank": 1,
+      "lineupKey": "7|1311|1361|1441|1541|1751|1861|5131",
+      "title": "河洛 · 花木兰 · 程咬金 · 李白",
+      "faction": "河洛",
+      "key_heroes": [
+        "花木兰",
+        "程咬金",
+        "李白"
+      ],
+      "key_portraits": [
+        {
+          "id": "1541",
+          "name": "花木兰",
+          "portrait": "assets/portraits/1541.png"
+        },
+        {
+          "id": "1441",
+          "name": "程咬金",
+          "portrait": "assets/portraits/1441.png"
+        },
+        {
+          "id": "1311",
+          "name": "李白",
+          "portrait": "assets/portraits/1311.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 11968,
+      "variantCount": 32,
+      "appearanceRate": 0.4032,
+      "top3Rate": 0.572,
+      "firstRate": 0.234,
+      "avgPlacement": 3.1753
+    },
+    {
+      "rank": 2,
+      "lineupKey": "7|1561|1741|1891|1991|5051|5061|5771",
+      "title": "大河流域 · 公孙离 · 瑶 · 虞姬",
+      "faction": "大河流域",
+      "key_heroes": [
+        "公孙离",
+        "瑶",
+        "虞姬"
+      ],
+      "key_portraits": [
+        {
+          "id": "1991",
+          "name": "公孙离",
+          "portrait": "assets/portraits/1991.png"
+        },
+        {
+          "id": "5051",
+          "name": "瑶",
+          "portrait": "assets/portraits/5051.png"
+        },
+        {
+          "id": "1741",
+          "name": "虞姬",
+          "portrait": "assets/portraits/1741.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 8829,
+      "variantCount": 26,
+      "appearanceRate": 0.2974,
+      "top3Rate": 0.6256,
+      "firstRate": 0.1386,
+      "avgPlacement": 3.0797
+    },
+    {
+      "rank": 3,
+      "lineupKey": "7|1101|1121|1131|1201|1211|5231|5241",
+      "title": "逐鹿 · 嬴政 · 庄周 · 芈月",
+      "faction": "逐鹿",
+      "key_heroes": [
+        "嬴政",
+        "庄周",
+        "芈月"
+      ],
+      "key_portraits": [
+        {
+          "id": "1101",
+          "name": "嬴政",
+          "portrait": "assets/portraits/1101.png"
+        },
+        {
+          "id": "1131",
+          "name": "庄周",
+          "portrait": "assets/portraits/1131.png"
+        },
+        {
+          "id": "1211",
+          "name": "芈月",
+          "portrait": "assets/portraits/1211.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 7633,
+      "variantCount": 27,
+      "appearanceRate": 0.2571,
+      "top3Rate": 0.4568,
+      "firstRate": 0.1366,
+      "avgPlacement": 3.6613
+    },
+    {
+      "rank": 4,
+      "lineupKey": "6|1061|1231|1271|1281|1411|1841",
+      "title": "三分之地 · 吕布 · 貂蝉 · 蔡文姬",
+      "faction": "三分之地",
+      "key_heroes": [
+        "吕布",
+        "貂蝉",
+        "蔡文姬"
+      ],
+      "key_portraits": [
+        {
+          "id": "1231",
+          "name": "吕布",
+          "portrait": "assets/portraits/1231.png"
+        },
+        {
+          "id": "1411",
+          "name": "貂蝉",
+          "portrait": "assets/portraits/1411.png"
+        },
+        {
+          "id": "1841",
+          "name": "蔡文姬",
+          "portrait": "assets/portraits/1841.png"
+        }
+      ],
+      "lineupSize": 6,
+      "count": 5139,
+      "variantCount": 26,
+      "appearanceRate": 0.1731,
+      "top3Rate": 0.3442,
+      "firstRate": 0.1761,
+      "avgPlacement": 3.9745
+    },
+    {
+      "rank": 5,
+      "lineupKey": "7|1441|1541|1751|1861|1931|5011|5071",
+      "title": "河洛 · 李信 · 程咬金 · 铠",
+      "faction": "河洛",
+      "key_heroes": [
+        "李信",
+        "程咬金",
+        "铠"
+      ],
+      "key_portraits": [
+        {
+          "id": "5071",
+          "name": "李信",
+          "portrait": "assets/portraits/5071.png"
+        },
+        {
+          "id": "1441",
+          "name": "程咬金",
+          "portrait": "assets/portraits/1441.png"
+        },
+        {
+          "id": "1931",
+          "name": "铠",
+          "portrait": "assets/portraits/1931.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 3948,
+      "variantCount": 27,
+      "appearanceRate": 0.133,
+      "top3Rate": 0.5616,
+      "firstRate": 0.1601,
+      "avgPlacement": 3.2637
+    },
+    {
+      "rank": 6,
+      "lineupKey": "6|1141|1861|5011|5051|5111|5641",
+      "title": "三分之地 · 猪八戒 · 明世隐 · 瑶",
+      "faction": "三分之地",
+      "key_heroes": [
+        "猪八戒",
+        "明世隐",
+        "瑶"
+      ],
+      "key_portraits": [
+        {
+          "id": "5111",
+          "name": "猪八戒",
+          "portrait": "assets/portraits/5111.png"
+        },
+        {
+          "id": "5011",
+          "name": "明世隐",
+          "portrait": "assets/portraits/5011.png"
+        },
+        {
+          "id": "5051",
+          "name": "瑶",
+          "portrait": "assets/portraits/5051.png"
+        }
+      ],
+      "lineupSize": 6,
+      "count": 3398,
+      "variantCount": 11,
+      "appearanceRate": 0.1145,
+      "top3Rate": 0.4997,
+      "firstRate": 0.2298,
+      "avgPlacement": 3.4102
+    },
+    {
+      "rank": 7,
+      "lineupKey": "6|1481|1661|5371|5451|5631|5641",
+      "title": "日落海 · 司空震 · 亚瑟 · 海诺",
+      "faction": "日落海",
+      "key_heroes": [
+        "司空震",
+        "亚瑟",
+        "海诺"
+      ],
+      "key_portraits": [
+        {
+          "id": "5371",
+          "name": "司空震",
+          "portrait": "assets/portraits/5371.png"
+        },
+        {
+          "id": "1661",
+          "name": "亚瑟",
+          "portrait": "assets/portraits/1661.png"
+        },
+        {
+          "id": "5631",
+          "name": "海诺",
+          "portrait": "assets/portraits/5631.png"
+        }
+      ],
+      "lineupSize": 6,
+      "count": 3338,
+      "variantCount": 10,
+      "appearanceRate": 0.1125,
+      "top3Rate": 0.3331,
+      "firstRate": 0.1777,
+      "avgPlacement": 4.065
+    },
+    {
+      "rank": 8,
+      "lineupKey": "7|1061|1161|1241|1271|1281|1461|1671",
+      "title": "三分之地 · 孙悟空 · 阿轲 · 露娜",
+      "faction": "三分之地",
+      "key_heroes": [
+        "孙悟空",
+        "阿轲",
+        "露娜"
+      ],
+      "key_portraits": [
+        {
+          "id": "1671",
+          "name": "孙悟空",
+          "portrait": "assets/portraits/1671.png"
+        },
+        {
+          "id": "1161",
+          "name": "阿轲",
+          "portrait": "assets/portraits/1161.png"
+        },
+        {
+          "id": "1461",
+          "name": "露娜",
+          "portrait": "assets/portraits/1461.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 2921,
+      "variantCount": 16,
+      "appearanceRate": 0.0984,
+      "top3Rate": 0.253,
+      "firstRate": 0.1181,
+      "avgPlacement": 4.4406
+    },
+    {
+      "rank": 9,
+      "lineupKey": "7|1561|1741|1871|1891|5171|5191|5771",
+      "title": "大河流域 · 东皇太一 · 敖隐 · 少司缘",
+      "faction": "大河流域",
+      "key_heroes": [
+        "东皇太一",
+        "敖隐",
+        "少司缘"
+      ],
+      "key_portraits": [
+        {
+          "id": "1871",
+          "name": "东皇太一",
+          "portrait": "assets/portraits/1871.png"
+        },
+        {
+          "id": "5191",
+          "name": "敖隐",
+          "portrait": "assets/portraits/5191.png"
+        },
+        {
+          "id": "5771",
+          "name": "少司缘",
+          "portrait": "assets/portraits/5771.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 2414,
+      "variantCount": 14,
+      "appearanceRate": 0.0813,
+      "top3Rate": 0.5269,
+      "firstRate": 0.1007,
+      "avgPlacement": 3.4118
+    },
+    {
+      "rank": 10,
+      "lineupKey": "6|1211|1771|1861|5231|5251|5271",
+      "title": "逐鹿 · 蒙恬 · 芈月 · 西施",
+      "faction": "逐鹿",
+      "key_heroes": [
+        "蒙恬",
+        "芈月",
+        "西施"
+      ],
+      "key_portraits": [
+        {
+          "id": "5271",
+          "name": "蒙恬",
+          "portrait": "assets/portraits/5271.png"
+        },
+        {
+          "id": "1211",
+          "name": "芈月",
+          "portrait": "assets/portraits/1211.png"
+        },
+        {
+          "id": "5231",
+          "name": "西施",
+          "portrait": "assets/portraits/5231.png"
+        }
+      ],
+      "lineupSize": 6,
+      "count": 2162,
+      "variantCount": 14,
+      "appearanceRate": 0.0728,
+      "top3Rate": 0.5694,
+      "firstRate": 0.1355,
+      "avgPlacement": 3.2997
+    },
+    {
+      "rank": 11,
+      "lineupKey": "7|1351|1861|1891|5041|5171|5251|5271",
+      "title": "大河流域 · 大司命 · 米莱狄 · 鬼谷子",
+      "faction": "大河流域",
+      "key_heroes": [
+        "大司命",
+        "米莱狄",
+        "鬼谷子"
+      ],
+      "key_portraits": [
+        {
+          "id": "5171",
+          "name": "大司命",
+          "portrait": "assets/portraits/5171.png"
+        },
+        {
+          "id": "5041",
+          "name": "米莱狄",
+          "portrait": "assets/portraits/5041.png"
+        },
+        {
+          "id": "1891",
+          "name": "鬼谷子",
+          "portrait": "assets/portraits/1891.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 1439,
+      "variantCount": 13,
+      "appearanceRate": 0.0485,
+      "top3Rate": 0.5539,
+      "firstRate": 0.1244,
+      "avgPlacement": 3.3523
+    },
+    {
+      "rank": 12,
+      "lineupKey": "7|1191|1491|1861|1891|5051|5171|5771",
+      "title": "大河流域 · 刘邦 · 瑶 · 大司命",
+      "faction": "大河流域",
+      "key_heroes": [
+        "刘邦",
+        "瑶",
+        "大司命"
+      ],
+      "key_portraits": [
+        {
+          "id": "1491",
+          "name": "刘邦",
+          "portrait": "assets/portraits/1491.png"
+        },
+        {
+          "id": "5051",
+          "name": "瑶",
+          "portrait": "assets/portraits/5051.png"
+        },
+        {
+          "id": "5171",
+          "name": "大司命",
+          "portrait": "assets/portraits/5171.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 1267,
+      "variantCount": 8,
+      "appearanceRate": 0.0427,
+      "top3Rate": 0.5517,
+      "firstRate": 0.1681,
+      "avgPlacement": 3.2739
+    },
+    {
+      "rank": 13,
+      "lineupKey": "7|1101|1131|1201|1751|1861|5231|5251",
+      "title": "逐鹿 · 嬴政 · 庄周 · 白起",
+      "faction": "逐鹿",
+      "key_heroes": [
+        "嬴政",
+        "庄周",
+        "白起"
+      ],
+      "key_portraits": [
+        {
+          "id": "1101",
+          "name": "嬴政",
+          "portrait": "assets/portraits/1101.png"
+        },
+        {
+          "id": "1131",
+          "name": "庄周",
+          "portrait": "assets/portraits/1131.png"
+        },
+        {
+          "id": "1201",
+          "name": "白起",
+          "portrait": "assets/portraits/1201.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 1223,
+      "variantCount": 13,
+      "appearanceRate": 0.0412,
+      "top3Rate": 0.7948,
+      "firstRate": 0.3099,
+      "avgPlacement": 2.462
+    },
+    {
+      "rank": 14,
+      "lineupKey": "7|1481|1661|1751|1861|5371|5631|5641",
+      "title": "日落海 · 司空震 · 姬小满 · 亚瑟",
+      "faction": "日落海",
+      "key_heroes": [
+        "司空震",
+        "姬小满",
+        "亚瑟"
+      ],
+      "key_portraits": [
+        {
+          "id": "5371",
+          "name": "司空震",
+          "portrait": "assets/portraits/5371.png"
+        },
+        {
+          "id": "5641",
+          "name": "姬小满",
+          "portrait": "assets/portraits/5641.png"
+        },
+        {
+          "id": "1661",
+          "name": "亚瑟",
+          "portrait": "assets/portraits/1661.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 1032,
+      "variantCount": 8,
+      "appearanceRate": 0.0348,
+      "top3Rate": 0.9041,
+      "firstRate": 0.5397,
+      "avgPlacement": 1.8101
+    },
+    {
+      "rank": 15,
+      "lineupKey": "7|1421|1591|1831|5031|5041|5141|5631",
+      "title": "日落海 · 安琪拉 · 海诺 · 朵莉亚",
+      "faction": "日落海",
+      "key_heroes": [
+        "安琪拉",
+        "海诺",
+        "朵莉亚"
+      ],
+      "key_portraits": [
+        {
+          "id": "1421",
+          "name": "安琪拉",
+          "portrait": "assets/portraits/1421.png"
+        },
+        {
+          "id": "5631",
+          "name": "海诺",
+          "portrait": "assets/portraits/5631.png"
+        },
+        {
+          "id": "1591",
+          "name": "朵莉亚",
+          "portrait": "assets/portraits/1591.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 1031,
+      "variantCount": 10,
+      "appearanceRate": 0.0347,
+      "top3Rate": 0.4083,
+      "firstRate": 0.1271,
+      "avgPlacement": 3.7081
+    },
+    {
+      "rank": 16,
+      "lineupKey": "7|1061|1271|1281|1411|1841|1861|1901",
+      "title": "三分之地 · 貂蝉 · 蔡文姬 · 曹操",
+      "faction": "三分之地",
+      "key_heroes": [
+        "貂蝉",
+        "蔡文姬",
+        "曹操"
+      ],
+      "key_portraits": [
+        {
+          "id": "1411",
+          "name": "貂蝉",
+          "portrait": "assets/portraits/1411.png"
+        },
+        {
+          "id": "1841",
+          "name": "蔡文姬",
+          "portrait": "assets/portraits/1841.png"
+        },
+        {
+          "id": "1281",
+          "name": "曹操",
+          "portrait": "assets/portraits/1281.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 1031,
+      "variantCount": 15,
+      "appearanceRate": 0.0347,
+      "top3Rate": 0.4471,
+      "firstRate": 0.2114,
+      "avgPlacement": 3.5199
+    },
+    {
+      "rank": 17,
+      "lineupKey": "7|1501|1831|1861|5031|5051|5061|5141",
+      "title": "大河流域 · 韩信 · 雅典娜 · 亚连",
+      "faction": "大河流域",
+      "key_heroes": [
+        "韩信",
+        "雅典娜",
+        "亚连"
+      ],
+      "key_portraits": [
+        {
+          "id": "1501",
+          "name": "韩信",
+          "portrait": "assets/portraits/1501.png"
+        },
+        {
+          "id": "1831",
+          "name": "雅典娜",
+          "portrait": "assets/portraits/1831.png"
+        },
+        {
+          "id": "5141",
+          "name": "亚连",
+          "portrait": "assets/portraits/5141.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 944,
+      "variantCount": 5,
+      "appearanceRate": 0.0318,
+      "top3Rate": 0.5551,
+      "firstRate": 0.1176,
+      "avgPlacement": 3.3231
+    },
+    {
+      "rank": 18,
+      "lineupKey": "8|1101|1121|1131|1201|1211|1861|5231|5251",
+      "title": "逐鹿 · 嬴政 · 庄周 · 白起",
+      "faction": "逐鹿",
+      "key_heroes": [
+        "嬴政",
+        "庄周",
+        "白起"
+      ],
+      "key_portraits": [
+        {
+          "id": "1101",
+          "name": "嬴政",
+          "portrait": "assets/portraits/1101.png"
+        },
+        {
+          "id": "1131",
+          "name": "庄周",
+          "portrait": "assets/portraits/1131.png"
+        },
+        {
+          "id": "1201",
+          "name": "白起",
+          "portrait": "assets/portraits/1201.png"
+        }
+      ],
+      "lineupSize": 8,
+      "count": 941,
+      "variantCount": 11,
+      "appearanceRate": 0.0317,
+      "top3Rate": 0.6015,
+      "firstRate": 0.1668,
+      "avgPlacement": 3.1403
+    },
+    {
+      "rank": 19,
+      "lineupKey": "7|1561|1751|1861|1891|1991|5051|5111",
+      "title": "大河流域 · 公孙离 · 猪八戒 · 瑶",
+      "faction": "大河流域",
+      "key_heroes": [
+        "公孙离",
+        "猪八戒",
+        "瑶"
+      ],
+      "key_portraits": [
+        {
+          "id": "1991",
+          "name": "公孙离",
+          "portrait": "assets/portraits/1991.png"
+        },
+        {
+          "id": "5111",
+          "name": "猪八戒",
+          "portrait": "assets/portraits/5111.png"
+        },
+        {
+          "id": "5051",
+          "name": "瑶",
+          "portrait": "assets/portraits/5051.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 930,
+      "variantCount": 10,
+      "appearanceRate": 0.0313,
+      "top3Rate": 0.8086,
+      "firstRate": 0.1946,
+      "avgPlacement": 2.514
+    },
+    {
+      "rank": 20,
+      "lineupKey": "7|1141|1441|1731|1751|1861|3121|5011",
+      "title": "河洛 · 沈梦溪 · 程咬金 · 李元芳",
+      "faction": "河洛",
+      "key_heroes": [
+        "沈梦溪",
+        "程咬金",
+        "李元芳"
+      ],
+      "key_portraits": [
+        {
+          "id": "3121",
+          "name": "沈梦溪",
+          "portrait": "assets/portraits/3121.png"
+        },
+        {
+          "id": "1441",
+          "name": "程咬金",
+          "portrait": "assets/portraits/1441.png"
+        },
+        {
+          "id": "1731",
+          "name": "李元芳",
+          "portrait": "assets/portraits/1731.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 824,
+      "variantCount": 9,
+      "appearanceRate": 0.0278,
+      "top3Rate": 0.6068,
+      "firstRate": 0.1226,
+      "avgPlacement": 3.1214
+    },
+    {
+      "rank": 21,
+      "lineupKey": "6|1111|1211|1861|5111|5311|5641",
+      "title": "逐鹿 · 镜 · 猪八戒 · 孙尚香",
+      "faction": "逐鹿",
+      "key_heroes": [
+        "镜",
+        "猪八戒",
+        "孙尚香"
+      ],
+      "key_portraits": [
+        {
+          "id": "5311",
+          "name": "镜",
+          "portrait": "assets/portraits/5311.png"
+        },
+        {
+          "id": "5111",
+          "name": "猪八戒",
+          "portrait": "assets/portraits/5111.png"
+        },
+        {
+          "id": "1111",
+          "name": "孙尚香",
+          "portrait": "assets/portraits/1111.png"
+        }
+      ],
+      "lineupSize": 6,
+      "count": 797,
+      "variantCount": 2,
+      "appearanceRate": 0.0268,
+      "top3Rate": 0.2396,
+      "firstRate": 0.0464,
+      "avgPlacement": 4.389
+    },
+    {
+      "rank": 22,
+      "lineupKey": "7|1141|1181|1761|1821|1861|1901|5011",
+      "title": "三分之地 · 诸葛亮 · 杨玉环 · 干将莫邪",
+      "faction": "三分之地",
+      "key_heroes": [
+        "诸葛亮",
+        "杨玉环",
+        "干将莫邪"
+      ],
+      "key_portraits": [
+        {
+          "id": "1901",
+          "name": "诸葛亮",
+          "portrait": "assets/portraits/1901.png"
+        },
+        {
+          "id": "1761",
+          "name": "杨玉环",
+          "portrait": "assets/portraits/1761.png"
+        },
+        {
+          "id": "1821",
+          "name": "干将莫邪",
+          "portrait": "assets/portraits/1821.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 783,
+      "variantCount": 3,
+      "appearanceRate": 0.0264,
+      "top3Rate": 0.5658,
+      "firstRate": 0.1762,
+      "avgPlacement": 3.2158
+    },
+    {
+      "rank": 23,
+      "lineupKey": "7|1591|1771|1831|5041|5141|5251|5771",
+      "title": "日落海 · 米莱狄 · 朵莉亚 · 亚连",
+      "faction": "日落海",
+      "key_heroes": [
+        "米莱狄",
+        "朵莉亚",
+        "亚连"
+      ],
+      "key_portraits": [
+        {
+          "id": "5041",
+          "name": "米莱狄",
+          "portrait": "assets/portraits/5041.png"
+        },
+        {
+          "id": "1591",
+          "name": "朵莉亚",
+          "portrait": "assets/portraits/1591.png"
+        },
+        {
+          "id": "5141",
+          "name": "亚连",
+          "portrait": "assets/portraits/5141.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 550,
+      "variantCount": 5,
+      "appearanceRate": 0.0185,
+      "top3Rate": 0.4891,
+      "firstRate": 0.0891,
+      "avgPlacement": 3.5291
+    },
+    {
+      "rank": 24,
+      "lineupKey": "3|1831|1861|3551",
+      "title": "日落海 · 雅典娜 · 艾琳 · 太乙真人",
+      "faction": "日落海",
+      "key_heroes": [
+        "雅典娜",
+        "艾琳",
+        "太乙真人"
+      ],
+      "key_portraits": [
+        {
+          "id": "1831",
+          "name": "雅典娜",
+          "portrait": "assets/portraits/1831.png"
+        },
+        {
+          "id": "3551",
+          "name": "艾琳",
+          "portrait": "assets/portraits/3551.png"
+        },
+        {
+          "id": "1861",
+          "name": "太乙真人",
+          "portrait": "assets/portraits/1861.png"
+        }
+      ],
+      "lineupSize": 3,
+      "count": 468,
+      "variantCount": 2,
+      "appearanceRate": 0.0158,
+      "top3Rate": 0.6902,
+      "firstRate": 0.1432,
+      "avgPlacement": 2.8782
+    },
+    {
+      "rank": 25,
+      "lineupKey": "6|1231|1411|1751|1841|1861|1901",
+      "title": "三分之地 · 吕布 · 诸葛亮 · 貂蝉",
+      "faction": "三分之地",
+      "key_heroes": [
+        "吕布",
+        "诸葛亮",
+        "貂蝉"
+      ],
+      "key_portraits": [
+        {
+          "id": "1231",
+          "name": "吕布",
+          "portrait": "assets/portraits/1231.png"
+        },
+        {
+          "id": "1901",
+          "name": "诸葛亮",
+          "portrait": "assets/portraits/1901.png"
+        },
+        {
+          "id": "1411",
+          "name": "貂蝉",
+          "portrait": "assets/portraits/1411.png"
+        }
+      ],
+      "lineupSize": 6,
+      "count": 461,
+      "variantCount": 7,
+      "appearanceRate": 0.0155,
+      "top3Rate": 0.9349,
+      "firstRate": 0.5727,
+      "avgPlacement": 1.6855
+    },
+    {
+      "rank": 26,
+      "lineupKey": "5|1061|1111|1281|1411|1841",
+      "title": "三分之地 · 蔡文姬 · 曹操 · 貂蝉",
+      "faction": "三分之地",
+      "key_heroes": [
+        "蔡文姬",
+        "曹操",
+        "貂蝉"
+      ],
+      "key_portraits": [
+        {
+          "id": "1841",
+          "name": "蔡文姬",
+          "portrait": "assets/portraits/1841.png"
+        },
+        {
+          "id": "1281",
+          "name": "曹操",
+          "portrait": "assets/portraits/1281.png"
+        },
+        {
+          "id": "1411",
+          "name": "貂蝉",
+          "portrait": "assets/portraits/1411.png"
+        }
+      ],
+      "lineupSize": 5,
+      "count": 450,
+      "variantCount": 3,
+      "appearanceRate": 0.0152,
+      "top3Rate": 0.0667,
+      "firstRate": 0.0267,
+      "avgPlacement": 5.2222
+    },
+    {
+      "rank": 27,
+      "lineupKey": "7|1311|1331|1441|1731|1751|1861|5091",
+      "title": "河洛 · 狄仁杰 · 程咬金 · 李元芳",
+      "faction": "河洛",
+      "key_heroes": [
+        "狄仁杰",
+        "程咬金",
+        "李元芳"
+      ],
+      "key_portraits": [
+        {
+          "id": "1331",
+          "name": "狄仁杰",
+          "portrait": "assets/portraits/1331.png"
+        },
+        {
+          "id": "1441",
+          "name": "程咬金",
+          "portrait": "assets/portraits/1441.png"
+        },
+        {
+          "id": "1731",
+          "name": "李元芳",
+          "portrait": "assets/portraits/1731.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 449,
+      "variantCount": 8,
+      "appearanceRate": 0.0151,
+      "top3Rate": 0.4543,
+      "firstRate": 0.1448,
+      "avgPlacement": 3.6214
+    },
+    {
+      "rank": 28,
+      "lineupKey": "6|1741|1891|1991|5051|5111|5771",
+      "title": "大河流域 · 公孙离 · 猪八戒 · 瑶",
+      "faction": "大河流域",
+      "key_heroes": [
+        "公孙离",
+        "猪八戒",
+        "瑶"
+      ],
+      "key_portraits": [
+        {
+          "id": "1991",
+          "name": "公孙离",
+          "portrait": "assets/portraits/1991.png"
+        },
+        {
+          "id": "5111",
+          "name": "猪八戒",
+          "portrait": "assets/portraits/5111.png"
+        },
+        {
+          "id": "5051",
+          "name": "瑶",
+          "portrait": "assets/portraits/5051.png"
+        }
+      ],
+      "lineupSize": 6,
+      "count": 424,
+      "variantCount": 4,
+      "appearanceRate": 0.0143,
+      "top3Rate": 0.5472,
+      "firstRate": 0.0778,
+      "avgPlacement": 3.3821
+    },
+    {
+      "rank": 29,
+      "lineupKey": "5|1231|1241|1461|1671|1861",
+      "title": "三分之地 · 孙悟空 · 露娜 · 吕布",
+      "faction": "三分之地",
+      "key_heroes": [
+        "孙悟空",
+        "露娜",
+        "吕布"
+      ],
+      "key_portraits": [
+        {
+          "id": "1671",
+          "name": "孙悟空",
+          "portrait": "assets/portraits/1671.png"
+        },
+        {
+          "id": "1461",
+          "name": "露娜",
+          "portrait": "assets/portraits/1461.png"
+        },
+        {
+          "id": "1231",
+          "name": "吕布",
+          "portrait": "assets/portraits/1231.png"
+        }
+      ],
+      "lineupSize": 5,
+      "count": 398,
+      "variantCount": 7,
+      "appearanceRate": 0.0134,
+      "top3Rate": 0.9296,
+      "firstRate": 0.6181,
+      "avgPlacement": 1.6608
+    },
+    {
+      "rank": 30,
+      "lineupKey": "7|1161|1481|1671|1761|1861|5021|5211",
+      "title": "裴擒虎 · 孙悟空 · 姜子牙",
+      "faction": "",
+      "key_heroes": [
+        "裴擒虎",
+        "孙悟空",
+        "姜子牙"
+      ],
+      "key_portraits": [
+        {
+          "id": "5021",
+          "name": "裴擒虎",
+          "portrait": "assets/portraits/5021.png"
+        },
+        {
+          "id": "1671",
+          "name": "孙悟空",
+          "portrait": "assets/portraits/1671.png"
+        },
+        {
+          "id": "1481",
+          "name": "姜子牙",
+          "portrait": "assets/portraits/1481.png"
+        }
+      ],
+      "lineupSize": 7,
+      "count": 376,
+      "variantCount": 2,
+      "appearanceRate": 0.0127,
+      "top3Rate": 0.492,
+      "firstRate": 0.1037,
+      "avgPlacement": 3.4814
+    }
+  ]
+}

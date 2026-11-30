@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+data/pack_custom_pages.json
+data/pack_match_log.json
+data/userdata_sync.local.json
+web-sync-data/

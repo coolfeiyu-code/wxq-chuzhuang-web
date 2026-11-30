@@ -1,0 +1,60 @@
+{
+  "version": "spec-v1.0",
+  "note": "只收录规格里写明的额外命门；河洛五套完整逐拍未决，不补全。装备命门（如自然法杖）不进入提醒。",
+  "packs": {
+    "M-S3": {
+      "system": "日落海整备",
+      "extras": [
+        {
+          "n": 4,
+          "talent": "聚沙成塔",
+          "tier": "质变",
+          "confidence": "确定"
+        }
+      ]
+    },
+    "M-W5": {
+      "system": "召唤序列",
+      "extras": [
+        {
+          "n": 2,
+          "talent": "敌后工作",
+          "tier": "质变",
+          "confidence": "确定"
+        }
+      ]
+    },
+    "M-D3": {
+      "system": "大河图腾",
+      "suppress": [
+        {
+          "n": 6,
+          "talent": "图腾长歌",
+          "reason": "C-04：箭雨第6拍按实转临境，不按图腾长歌"
+        }
+      ],
+      "extras": [
+        {
+          "n": 6,
+          "talent": "实转临境",
+          "tier": "生死",
+          "confidence": "确定",
+          "conflicts": [
+            "C-04"
+          ]
+        }
+      ]
+    },
+    "M-T3": {
+      "system": "三分登场",
+      "overrides": [
+        {
+          "n": 3,
+          "talent": "进击战歌",
+          "tier": "生死",
+          "confidence": "确定"
+        }
+      ]
+    }
+  }
+}

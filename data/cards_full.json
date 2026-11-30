@@ -1,0 +1,8065 @@
+{
+ "fetched_at": "2026-11-26T16:27:18.091Z",
+ "source": "https://www.datawxq.com/assets/seo-B3j7yTgU.js",
+ "note": "全量官方牌表；装备含万象大赛+钻石狂潮+日落海，英雄牌按 relationName 分阵营，天赋牌含 diamond 拍次",
+ "counts": {
+  "equips": 105,
+  "heroes": 85,
+  "talents": 433,
+  "effects": 130,
+  "packs": 55
+ },
+ "equips": [
+  {
+   "id": "643100",
+   "name": "风暴巨剑",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643100.png"
+  },
+  {
+   "id": "643800",
+   "name": "圣者法典",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643800.png"
+  },
+  {
+   "id": "643700",
+   "name": "雷鸣刃",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643700.png"
+  },
+  {
+   "id": "643600",
+   "name": "守护者之铠",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643600.png"
+  },
+  {
+   "id": "643500",
+   "name": "力量腰带",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643500.png"
+  },
+  {
+   "id": "643400",
+   "name": "破碎圣杯",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643400.png"
+  },
+  {
+   "id": "643300",
+   "name": "速击之枪",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643300.png"
+  },
+  {
+   "id": "643200",
+   "name": "大棒",
+   "group": "万象大赛",
+   "sub": "基础装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/643200.png"
+  },
+  {
+   "id": "643503",
+   "name": "魔女斗篷",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643503.png"
+  },
+  {
+   "id": "643602",
+   "name": "极寒风暴",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643602.png"
+  },
+  {
+   "id": "643805",
+   "name": "御灵之纱",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643805.png"
+  },
+  {
+   "id": "643804",
+   "name": "生命魔典",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643804.png"
+  },
+  {
+   "id": "643803",
+   "name": "炽热支配者",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643803.png"
+  },
+  {
+   "id": "643802",
+   "name": "贤者之书",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643802.png"
+  },
+  {
+   "id": "643705",
+   "name": "魔律之刃",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643705.png"
+  },
+  {
+   "id": "643304",
+   "name": "铸梦·逐风",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643304.png"
+  },
+  {
+   "id": "643103",
+   "name": "无尽巨剑",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643103.png"
+  },
+  {
+   "id": "643104",
+   "name": "制裁之剑",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643104.png"
+  },
+  {
+   "id": "643105",
+   "name": "纯净苍穹",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643105.png"
+  },
+  {
+   "id": "643704",
+   "name": "红魔",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643704.png"
+  },
+  {
+   "id": "643202",
+   "name": "虚无法杖",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643202.png"
+  },
+  {
+   "id": "643205",
+   "name": "寒霜侵袭",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643205.png"
+  },
+  {
+   "id": "643208",
+   "name": "自然法杖",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643208.png"
+  },
+  {
+   "id": "643207",
+   "name": "金色圣剑",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643207.png"
+  },
+  {
+   "id": "643703",
+   "name": "名刀·司命",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643703.png"
+  },
+  {
+   "id": "643301",
+   "name": "影牙",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643301.png"
+  },
+  {
+   "id": "643302",
+   "name": "破晓",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643302.png"
+  },
+  {
+   "id": "641010",
+   "name": "凝渊",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/641010.png"
+  },
+  {
+   "id": "641015",
+   "name": "日渊",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/641015.png"
+  },
+  {
+   "id": "643702",
+   "name": "冥王",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643702.png"
+  },
+  {
+   "id": "643401",
+   "name": "痛苦面具",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643401.png"
+  },
+  {
+   "id": "643402",
+   "name": "法源之杯",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643402.png"
+  },
+  {
+   "id": "643403",
+   "name": "破茧之衣",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643403.png"
+  },
+  {
+   "id": "643404",
+   "name": "聚灵水晶",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643404.png"
+  },
+  {
+   "id": "643603",
+   "name": "近卫荣耀",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643603.png"
+  },
+  {
+   "id": "643501",
+   "name": "霸者重铠",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643501.png"
+  },
+  {
+   "id": "643502",
+   "name": "不死鸟之眼",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643502.png"
+  },
+  {
+   "id": "643604",
+   "name": "反伤重甲",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643604.png"
+  },
+  {
+   "id": "643504",
+   "name": "红莲炎甲",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643504.png"
+  },
+  {
+   "id": "643601",
+   "name": "不祥征兆",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/equips/643601.png"
+  },
+  {
+   "id": "644104",
+   "name": "法潮灵杖",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644104.png"
+  },
+  {
+   "id": "641006",
+   "name": "鼓舞之戒",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/641006.png"
+  },
+  {
+   "id": "643206",
+   "name": "梦魇之牙",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/643206.png"
+  },
+  {
+   "id": "6363182",
+   "name": "三分旗帜",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/6363182.png"
+  },
+  {
+   "id": "644112",
+   "name": "强敌克星",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644112.png"
+  },
+  {
+   "id": "644111",
+   "name": "怒神项链",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644111.png"
+  },
+  {
+   "id": "644110",
+   "name": "魂灭灵冠",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644110.png"
+  },
+  {
+   "id": "644109",
+   "name": "灵泉项链",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644109.png"
+  },
+  {
+   "id": "644105",
+   "name": "护命灵珠",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644105.png"
+  },
+  {
+   "id": "644103",
+   "name": "断念",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644103.png"
+  },
+  {
+   "id": "643303",
+   "name": "末世",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/643303.png"
+  },
+  {
+   "id": "644108",
+   "name": "根源之力",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644108.png"
+  },
+  {
+   "id": "644107",
+   "name": "魂祭绝刃",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644107.png"
+  },
+  {
+   "id": "641023",
+   "name": "不屈意志",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/641023.png"
+  },
+  {
+   "id": "644004",
+   "name": "灵泉法杖",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644004.png"
+  },
+  {
+   "id": "644101",
+   "name": "破妄之刃",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644101.png"
+  },
+  {
+   "id": "644102",
+   "name": "破阵战芒",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644102.png"
+  },
+  {
+   "id": "644106",
+   "name": "光辉圣铠",
+   "group": "万象大赛",
+   "sub": "天赋装备",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/644106.png"
+  },
+  {
+   "id": "641001",
+   "name": "学识宝石",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641001.png"
+  },
+  {
+   "id": "644113",
+   "name": "驱雷",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/644113.png"
+  },
+  {
+   "id": "641003",
+   "name": "聚灵法杖",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641003.png"
+  },
+  {
+   "id": "643801",
+   "name": "噬神之书",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/643801.png"
+  },
+  {
+   "id": "643701",
+   "name": "征服之剑",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/643701.png"
+  },
+  {
+   "id": "641009",
+   "name": "静谧之铃",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641009.png"
+  },
+  {
+   "id": "641007",
+   "name": "热血拳套",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641007.png"
+  },
+  {
+   "id": "641005",
+   "name": "捕能手套",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641005.png"
+  },
+  {
+   "id": "641004",
+   "name": "分身镜",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641004.png"
+  },
+  {
+   "id": "641014",
+   "name": "盛华",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641014.png"
+  },
+  {
+   "id": "644114",
+   "name": "怒莲之刺",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/644114.png"
+  },
+  {
+   "id": "644115",
+   "name": "银莲庇佑",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/644115.png"
+  },
+  {
+   "id": "644116",
+   "name": "机器头",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/644116.png"
+  },
+  {
+   "id": "644117",
+   "name": "阿科米亚之子",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/644117.png"
+  },
+  {
+   "id": "644118",
+   "name": "套娃枪",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/644118.png"
+  },
+  {
+   "id": "644119",
+   "name": "磐石之心",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/644119.png"
+  },
+  {
+   "id": "641008",
+   "name": "小鹿的庇护",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641008.png"
+  },
+  {
+   "id": "641021",
+   "name": "青莲剑谱",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641021.png"
+  },
+  {
+   "id": "641002",
+   "name": "百锻刀",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/641002.png"
+  },
+  {
+   "id": "42101",
+   "name": "玄微之种",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/42101.png"
+  },
+  {
+   "id": "810074",
+   "name": "魔道之石",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810074.png"
+  },
+  {
+   "id": "810075",
+   "name": "砂之守卫",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810075.png"
+  },
+  {
+   "id": "810076",
+   "name": "龙魂斗篷",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810076.png"
+  },
+  {
+   "id": "810077",
+   "name": "符文大剑",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810077.png"
+  },
+  {
+   "id": "810096",
+   "name": "夺魂刃",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810096.png"
+  },
+  {
+   "id": "810097",
+   "name": "极影·形昭",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810097.png"
+  },
+  {
+   "id": "810098",
+   "name": "暗影战斧",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810098.png"
+  },
+  {
+   "id": "810222",
+   "name": "逐日之弓",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810222.png"
+  },
+  {
+   "id": "810223",
+   "name": "徐行·凛冬",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810223.png"
+  },
+  {
+   "id": "810250",
+   "name": "碎星锤",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810250.png"
+  },
+  {
+   "id": "810251",
+   "name": "日暮之流",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810251.png"
+  },
+  {
+   "id": "810252",
+   "name": "霸者重装",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810252.png"
+  },
+  {
+   "id": "810253",
+   "name": "近卫·星泉",
+   "group": "钻石狂潮",
+   "sub": "特殊装备",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/810253.png"
+  },
+  {
+   "id": "6365172",
+   "name": "流云之刺",
+   "group": "日落海装备",
+   "sub": "日落海装备",
+   "faction": "日落海",
+   "quality": 0,
+   "stage": "",
+   "icon": "assets/equips/6365172.png"
+  },
+  {
+   "id": "6365173",
+   "name": "翼苍穹盾",
+   "group": "日落海装备",
+   "sub": "日落海装备",
+   "faction": "日落海",
+   "quality": 0,
+   "stage": "",
+   "icon": "assets/equips/6365173.png"
+  },
+  {
+   "id": "6365174",
+   "name": "掠魂爪",
+   "group": "日落海装备",
+   "sub": "日落海装备",
+   "faction": "日落海",
+   "quality": 0,
+   "stage": "",
+   "icon": "assets/equips/6365174.png"
+  },
+  {
+   "id": "6365175",
+   "name": "永冻霜羽",
+   "group": "日落海装备",
+   "sub": "日落海装备",
+   "faction": "日落海",
+   "quality": 0,
+   "stage": "",
+   "icon": "assets/equips/6365175.png"
+  },
+  {
+   "id": "6365176",
+   "name": "苍穹王权",
+   "group": "日落海装备",
+   "sub": "日落海装备",
+   "faction": "日落海",
+   "quality": 0,
+   "stage": "",
+   "icon": "assets/equips/6365176.png"
+  },
+  {
+   "id": "6365177",
+   "name": "唤鹰骨笛",
+   "group": "日落海装备",
+   "sub": "日落海装备",
+   "faction": "日落海",
+   "quality": 0,
+   "stage": "",
+   "icon": "assets/equips/6365177.png"
+  },
+  {
+   "id": "7542",
+   "name": "机关匣",
+   "group": "万象大赛",
+   "sub": "特殊装备",
+   "faction": "逐鹿",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/equips/7542.png"
+  },
+  {
+   "id": "41124",
+   "name": "星源装甲",
+   "group": "日落海装备",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/41124.png"
+  },
+  {
+   "id": "41125",
+   "name": "星源狩枪",
+   "group": "日落海装备",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/41125.png"
+  },
+  {
+   "id": "41126",
+   "name": "星源星徽",
+   "group": "日落海装备",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/41126.png"
+  },
+  {
+   "id": "41127",
+   "name": "星源合金盾",
+   "group": "日落海装备",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/41127.png"
+  },
+  {
+   "id": "41128",
+   "name": "月影之力",
+   "group": "日落海装备",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/equips/41128.png"
+  },
+  {
+   "id": "42102",
+   "name": "双剑·雄",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/equips/42102.png"
+  },
+  {
+   "id": "42103",
+   "name": "双剑·雌",
+   "group": "万象大赛",
+   "sub": "普通装备",
+   "faction": "",
+   "quality": 1,
+   "stage": "",
+   "icon": ""
+  }
+ ],
+ "heroes": [
+  {
+   "id": "1941",
+   "name": "苏烈",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/1941.png"
+  },
+  {
+   "id": "5221",
+   "name": "曜",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/5221.png"
+  },
+  {
+   "id": "1181",
+   "name": "孙膑",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/1181.png"
+  },
+  {
+   "id": "5031",
+   "name": "狂铁",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/5031.png"
+  },
+  {
+   "id": "1111",
+   "name": "孙尚香",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/1111.png"
+  },
+  {
+   "id": "1971",
+   "name": "弈星",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/1971.png"
+  },
+  {
+   "id": "1821",
+   "name": "干将莫邪",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/1821.png"
+  },
+  {
+   "id": "1731",
+   "name": "李元芳",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/1731.png"
+  },
+  {
+   "id": "1681",
+   "name": "牛魔",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/hero_cards/1681.png"
+  },
+  {
+   "id": "5141",
+   "name": "亚连",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/5141.png"
+  },
+  {
+   "id": "5041",
+   "name": "米莱狄",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/5041.png"
+  },
+  {
+   "id": "1351",
+   "name": "项羽",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1351.png"
+  },
+  {
+   "id": "1891",
+   "name": "鬼谷子",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1891.png"
+  },
+  {
+   "id": "1981",
+   "name": "梦奇",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1981.png"
+  },
+  {
+   "id": "1211",
+   "name": "芈月",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1211.png"
+  },
+  {
+   "id": "3121",
+   "name": "沈梦溪",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/3121.png"
+  },
+  {
+   "id": "5091",
+   "name": "盾山",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/5091.png"
+  },
+  {
+   "id": "1281",
+   "name": "曹操",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1281.png"
+  },
+  {
+   "id": "1741",
+   "name": "虞姬",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1741.png"
+  },
+  {
+   "id": "1321",
+   "name": "马可波罗",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1321.png"
+  },
+  {
+   "id": "1071",
+   "name": "赵云",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1071.png"
+  },
+  {
+   "id": "1911",
+   "name": "大乔",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1911.png"
+  },
+  {
+   "id": "1991",
+   "name": "公孙离",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1991.png"
+  },
+  {
+   "id": "1961",
+   "name": "百里守约",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1961.png"
+  },
+  {
+   "id": "1081",
+   "name": "墨子",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1081.png"
+  },
+  {
+   "id": "1951",
+   "name": "百里玄策",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1951.png"
+  },
+  {
+   "id": "1051",
+   "name": "廉颇",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1051.png"
+  },
+  {
+   "id": "5271",
+   "name": "蒙恬",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/5271.png"
+  },
+  {
+   "id": "1841",
+   "name": "蔡文姬",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/hero_cards/1841.png"
+  },
+  {
+   "id": "5061",
+   "name": "云中君",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5061.png"
+  },
+  {
+   "id": "5641",
+   "name": "姬小满",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5641.png"
+  },
+  {
+   "id": "1771",
+   "name": "苍",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1771.png"
+  },
+  {
+   "id": "1931",
+   "name": "铠",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1931.png"
+  },
+  {
+   "id": "1201",
+   "name": "白起",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1201.png"
+  },
+  {
+   "id": "5011",
+   "name": "明世隐",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5011.png"
+  },
+  {
+   "id": "1161",
+   "name": "阿轲",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1161.png"
+  },
+  {
+   "id": "5181",
+   "name": "马超",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5181.png"
+  },
+  {
+   "id": "5021",
+   "name": "裴擒虎",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5021.png"
+  },
+  {
+   "id": "1391",
+   "name": "老夫子",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1391.png"
+  },
+  {
+   "id": "5231",
+   "name": "西施",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5231.png"
+  },
+  {
+   "id": "1141",
+   "name": "刘禅",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1141.png"
+  },
+  {
+   "id": "5111",
+   "name": "猪八戒",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5111.png"
+  },
+  {
+   "id": "1441",
+   "name": "程咬金",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1441.png"
+  },
+  {
+   "id": "1331",
+   "name": "狄仁杰",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1331.png"
+  },
+  {
+   "id": "1561",
+   "name": "张良",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1561.png"
+  },
+  {
+   "id": "5771",
+   "name": "少司缘",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5771.png"
+  },
+  {
+   "id": "1661",
+   "name": "亚瑟",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1661.png"
+  },
+  {
+   "id": "1751",
+   "name": "钟馗",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1751.png"
+  },
+  {
+   "id": "1411",
+   "name": "貂蝉",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1411.png"
+  },
+  {
+   "id": "1421",
+   "name": "安琪拉",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1421.png"
+  },
+  {
+   "id": "5051",
+   "name": "瑶",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5051.png"
+  },
+  {
+   "id": "5311",
+   "name": "镜",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/5311.png"
+  },
+  {
+   "id": "1591",
+   "name": "朵莉亚",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/hero_cards/1591.png"
+  },
+  {
+   "id": "5451",
+   "name": "莱西奥",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/5451.png"
+  },
+  {
+   "id": "5131",
+   "name": "上官婉儿",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/5131.png"
+  },
+  {
+   "id": "3551",
+   "name": "艾琳",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/3551.png"
+  },
+  {
+   "id": "1191",
+   "name": "扁鹊",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1191.png"
+  },
+  {
+   "id": "1101",
+   "name": "嬴政",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1101.png"
+  },
+  {
+   "id": "5071",
+   "name": "李信",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/5071.png"
+  },
+  {
+   "id": "1311",
+   "name": "李白",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1311.png"
+  },
+  {
+   "id": "1831",
+   "name": "雅典娜",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1831.png"
+  },
+  {
+   "id": "1861",
+   "name": "太乙真人",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1861.png"
+  },
+  {
+   "id": "1671",
+   "name": "孙悟空",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1671.png"
+  },
+  {
+   "id": "1271",
+   "name": "甄姬",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1271.png"
+  },
+  {
+   "id": "1061",
+   "name": "小乔",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1061.png"
+  },
+  {
+   "id": "5171",
+   "name": "大司命",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/5171.png"
+  },
+  {
+   "id": "1131",
+   "name": "庄周",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1131.png"
+  },
+  {
+   "id": "1491",
+   "name": "刘邦",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1491.png"
+  },
+  {
+   "id": "1901",
+   "name": "诸葛亮",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1901.png"
+  },
+  {
+   "id": "1501",
+   "name": "韩信",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/1501.png"
+  },
+  {
+   "id": "5241",
+   "name": "蒙犽",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/hero_cards/5241.png"
+  },
+  {
+   "id": "1871",
+   "name": "东皇太一",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1871.png"
+  },
+  {
+   "id": "5191",
+   "name": "敖隐",
+   "group": "大河流域",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/5191.png"
+  },
+  {
+   "id": "5251",
+   "name": "鲁班大师",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/5251.png"
+  },
+  {
+   "id": "1541",
+   "name": "花木兰",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1541.png"
+  },
+  {
+   "id": "5371",
+   "name": "司空震",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/5371.png"
+  },
+  {
+   "id": "1481",
+   "name": "姜子牙",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1481.png"
+  },
+  {
+   "id": "1361",
+   "name": "武则天",
+   "group": "河洛",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1361.png"
+  },
+  {
+   "id": "1231",
+   "name": "吕布",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1231.png"
+  },
+  {
+   "id": "5211",
+   "name": "海月",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/5211.png"
+  },
+  {
+   "id": "1121",
+   "name": "鲁班七号",
+   "group": "逐鹿",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1121.png"
+  },
+  {
+   "id": "5631",
+   "name": "海诺",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/5631.png"
+  },
+  {
+   "id": "1461",
+   "name": "露娜",
+   "group": "日落海",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1461.png"
+  },
+  {
+   "id": "1761",
+   "name": "杨玉环",
+   "group": "无阵营",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1761.png"
+  },
+  {
+   "id": "1241",
+   "name": "周瑜",
+   "group": "三分之地",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/hero_cards/1241.png"
+  }
+ ],
+ "talents": [
+  {
+   "id": "613007",
+   "name": "防御领域",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 1,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613007.png"
+  },
+  {
+   "id": "681028",
+   "name": "破格",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681028.png"
+  },
+  {
+   "id": "681026",
+   "name": "好聚好散",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681026.png"
+  },
+  {
+   "id": "681025",
+   "name": "瓶中人",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681025.png"
+  },
+  {
+   "id": "681024",
+   "name": "战争头牌",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681024.png"
+  },
+  {
+   "id": "681022",
+   "name": "节能商店",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681022.png"
+  },
+  {
+   "id": "681021",
+   "name": "微弱优势",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681021.png"
+  },
+  {
+   "id": "681020",
+   "name": "刻舟减蓝",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681020.png"
+  },
+  {
+   "id": "681018",
+   "name": "班叔的遗留物",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681018.png"
+  },
+  {
+   "id": "681009",
+   "name": "猪猪",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681009.png"
+  },
+  {
+   "id": "671012",
+   "name": "预言家",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671012.png"
+  },
+  {
+   "id": "671010",
+   "name": "二象性",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671010.png"
+  },
+  {
+   "id": "671003",
+   "name": "存款利息",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671003.png"
+  },
+  {
+   "id": "635041",
+   "name": "三分新援",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635041.png"
+  },
+  {
+   "id": "635036",
+   "name": "日落海新援",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635036.png"
+  },
+  {
+   "id": "635031",
+   "name": "大河新援",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635031.png"
+  },
+  {
+   "id": "635026",
+   "name": "逐鹿新援",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635026.png"
+  },
+  {
+   "id": "635014",
+   "name": "河洛新援",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635014.png"
+  },
+  {
+   "id": "635605",
+   "name": "孙尚香·强化",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635605.png"
+  },
+  {
+   "id": "635604",
+   "name": "干将·强化",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 1,
+   "stage": "初始阵容",
+   "icon": "assets/talents/635604.png"
+  },
+  {
+   "id": "635603",
+   "name": "狂铁·强化",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 1,
+   "stage": "初始阵容",
+   "icon": "assets/talents/635603.png"
+  },
+  {
+   "id": "634020",
+   "name": "随机成长",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634020.png"
+  },
+  {
+   "id": "633003",
+   "name": "加速成长",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/633003.png"
+  },
+  {
+   "id": "632008",
+   "name": "专注射击",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632008.png"
+  },
+  {
+   "id": "632006",
+   "name": "银算盘",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632006.png"
+  },
+  {
+   "id": "632002",
+   "name": "五福临门",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632002.png"
+  },
+  {
+   "id": "632001",
+   "name": "小电池包",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632001.png"
+  },
+  {
+   "id": "623003",
+   "name": "兵行诡招",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/623003.png"
+  },
+  {
+   "id": "623002",
+   "name": "复印机",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/623002.png"
+  },
+  {
+   "id": "622001",
+   "name": "双人游",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 1,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622001.png"
+  },
+  {
+   "id": "613003",
+   "name": "里程碑",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 1,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613003.png"
+  },
+  {
+   "id": "614005",
+   "name": "三十而立",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 1,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614005.png"
+  },
+  {
+   "id": "613005",
+   "name": "整装待发",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 1,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613005.png"
+  },
+  {
+   "id": "613006",
+   "name": "先苦后甜",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 1,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613006.png"
+  },
+  {
+   "id": "636201",
+   "name": "多彩古币",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636201.png"
+  },
+  {
+   "id": "636115",
+   "name": "动能灌注",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636115.png"
+  },
+  {
+   "id": "613009",
+   "name": "卧薪尝胆",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613009.png"
+  },
+  {
+   "id": "613010",
+   "name": "绝对领域",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613010.png"
+  },
+  {
+   "id": "681030",
+   "name": "丢盔弃甲",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681030.png"
+  },
+  {
+   "id": "636224",
+   "name": "红豆之托",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636224.png"
+  },
+  {
+   "id": "614002",
+   "name": "紧急行动",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614002.png"
+  },
+  {
+   "id": "614003",
+   "name": "临时增幅",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614003.png"
+  },
+  {
+   "id": "614004",
+   "name": "王牌认证",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614004.png"
+  },
+  {
+   "id": "613004",
+   "name": "人才济济",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613004.png"
+  },
+  {
+   "id": "681027",
+   "name": "大买卖",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681027.png"
+  },
+  {
+   "id": "681014",
+   "name": "补给线：开团",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681014.png"
+  },
+  {
+   "id": "614008",
+   "name": "三十而达",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614008.png"
+  },
+  {
+   "id": "681010",
+   "name": "扩编名额",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681010.png"
+  },
+  {
+   "id": "681008",
+   "name": "战前叫阵",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681008.png"
+  },
+  {
+   "id": "615005",
+   "name": "极限操作",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/615005.png"
+  },
+  {
+   "id": "681006",
+   "name": "前线堡垒",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681006.png"
+  },
+  {
+   "id": "613002",
+   "name": "保持进步",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613002.png"
+  },
+  {
+   "id": "622002",
+   "name": "人才市场",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622002.png"
+  },
+  {
+   "id": "681004",
+   "name": "群英荟萃",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681004.png"
+  },
+  {
+   "id": "622005",
+   "name": "凯旋征召",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622005.png"
+  },
+  {
+   "id": "622006",
+   "name": "中坚力量",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622006.png"
+  },
+  {
+   "id": "681003",
+   "name": "抢攻",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681003.png"
+  },
+  {
+   "id": "622009",
+   "name": "常胜将军",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622009.png"
+  },
+  {
+   "id": "681002",
+   "name": "神秘英雄",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681002.png"
+  },
+  {
+   "id": "671020",
+   "name": "厉兵秣马",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671020.png"
+  },
+  {
+   "id": "671017",
+   "name": "一个响指",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671017.png"
+  },
+  {
+   "id": "671016",
+   "name": "拍卖专家",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671016.png"
+  },
+  {
+   "id": "623007",
+   "name": "伤害转化器",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/623007.png"
+  },
+  {
+   "id": "623008",
+   "name": "终极复印机",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/623008.png"
+  },
+  {
+   "id": "671015",
+   "name": "透支",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671015.png"
+  },
+  {
+   "id": "671011",
+   "name": "祝你好运",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671011.png"
+  },
+  {
+   "id": "671009",
+   "name": "富贵险中求",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671009.png"
+  },
+  {
+   "id": "671007",
+   "name": "逆袭之路",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671007.png"
+  },
+  {
+   "id": "632009",
+   "name": "如法炮制",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632009.png"
+  },
+  {
+   "id": "632010",
+   "name": "消费返利",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632010.png"
+  },
+  {
+   "id": "671006",
+   "name": "小小的助力",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671006.png"
+  },
+  {
+   "id": "632013",
+   "name": "金算盘",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632013.png"
+  },
+  {
+   "id": "632014",
+   "name": "超专注射击",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632014.png"
+  },
+  {
+   "id": "633001",
+   "name": "电池包",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/633001.png"
+  },
+  {
+   "id": "633002",
+   "name": "结伴",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/633002.png"
+  },
+  {
+   "id": "671002",
+   "name": "小身体大能量",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671002.png"
+  },
+  {
+   "id": "633013",
+   "name": "同路人",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/633013.png"
+  },
+  {
+   "id": "671001",
+   "name": "一分钱一分货",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671001.png"
+  },
+  {
+   "id": "633017",
+   "name": "重装上阵",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/633017.png"
+  },
+  {
+   "id": "633018",
+   "name": "成年礼",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/633018.png"
+  },
+  {
+   "id": "646011",
+   "name": "怒神项链",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646011.png"
+  },
+  {
+   "id": "634001",
+   "name": "大电池包",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634001.png"
+  },
+  {
+   "id": "634012",
+   "name": "限制性进化",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634012.png"
+  },
+  {
+   "id": "634013",
+   "name": "援军",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634013.png"
+  },
+  {
+   "id": "646004",
+   "name": "法潮灵杖",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646004.png"
+  },
+  {
+   "id": "634015",
+   "name": "自适应武装",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634015.png"
+  },
+  {
+   "id": "634018",
+   "name": "虚构装备",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634018.png"
+  },
+  {
+   "id": "634019",
+   "name": "战术模组",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634019.png"
+  },
+  {
+   "id": "646003",
+   "name": "断念",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646003.png"
+  },
+  {
+   "id": "634021",
+   "name": "控能达人",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634021.png"
+  },
+  {
+   "id": "634025",
+   "name": "强者自强",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634025.png"
+  },
+  {
+   "id": "634026",
+   "name": "破败之力",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634026.png"
+  },
+  {
+   "id": "646002",
+   "name": "破阵战芒",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646002.png"
+  },
+  {
+   "id": "646001",
+   "name": "破妄之刃",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646001.png"
+  },
+  {
+   "id": "634031",
+   "name": "随机进化",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634031.png"
+  },
+  {
+   "id": "638008",
+   "name": "瞬影连斩",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638008.png"
+  },
+  {
+   "id": "613008",
+   "name": "重大里程碑",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 2,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613008.png"
+  },
+  {
+   "id": "638003",
+   "name": "胜之不武",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638003.png"
+  },
+  {
+   "id": "63700801",
+   "name": "崛起",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/63700801.png"
+  },
+  {
+   "id": "636601",
+   "name": "协同一致",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636601.png"
+  },
+  {
+   "id": "636516",
+   "name": "荆棘牢笼",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636516.png"
+  },
+  {
+   "id": "636514",
+   "name": "因缘际会",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636514.png"
+  },
+  {
+   "id": "635002",
+   "name": "超速成长",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635002.png"
+  },
+  {
+   "id": "636512",
+   "name": "坚不可摧",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636512.png"
+  },
+  {
+   "id": "636510",
+   "name": "图腾启灵",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636510.png"
+  },
+  {
+   "id": "636509",
+   "name": "化为熊灵",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636509.png"
+  },
+  {
+   "id": "635015",
+   "name": "河洛来客",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635015.png"
+  },
+  {
+   "id": "636506",
+   "name": "生命绽放",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636506.png"
+  },
+  {
+   "id": "635017",
+   "name": "河洛精兵",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635017.png"
+  },
+  {
+   "id": "636415",
+   "name": "贤士登门",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636415.png"
+  },
+  {
+   "id": "635021",
+   "name": "前浪的荣光",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635021.png"
+  },
+  {
+   "id": "635024",
+   "name": "全军列阵",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635024.png"
+  },
+  {
+   "id": "636413",
+   "name": "乘胜追击",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636413.png"
+  },
+  {
+   "id": "635027",
+   "name": "逐鹿来客",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635027.png"
+  },
+  {
+   "id": "636412",
+   "name": "鲸吞",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636412.png"
+  },
+  {
+   "id": "635029",
+   "name": "逐鹿精兵",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635029.png"
+  },
+  {
+   "id": "636409",
+   "name": "强力小弟",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636409.png"
+  },
+  {
+   "id": "636401",
+   "name": "技高一筹",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636401.png"
+  },
+  {
+   "id": "635032",
+   "name": "大河来客",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635032.png"
+  },
+  {
+   "id": "636317",
+   "name": "膨化生命",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636317.png"
+  },
+  {
+   "id": "635034",
+   "name": "大河精兵",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635034.png"
+  },
+  {
+   "id": "636314",
+   "name": "锦囊妙计",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636314.png"
+  },
+  {
+   "id": "636312",
+   "name": "擂台猛虎",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636312.png"
+  },
+  {
+   "id": "635037",
+   "name": "日落海来客",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635037.png"
+  },
+  {
+   "id": "636310",
+   "name": "勇冠三军",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636310.png"
+  },
+  {
+   "id": "635039",
+   "name": "日落海精兵",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635039.png"
+  },
+  {
+   "id": "636307",
+   "name": "卧龙威势",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636307.png"
+  },
+  {
+   "id": "636306",
+   "name": "一身是胆",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636306.png"
+  },
+  {
+   "id": "635042",
+   "name": "三分来客",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635042.png"
+  },
+  {
+   "id": "636304",
+   "name": "乐善好施",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636304.png"
+  },
+  {
+   "id": "635044",
+   "name": "三分精兵",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635044.png"
+  },
+  {
+   "id": "636221",
+   "name": "幸运硬币",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636221.png"
+  },
+  {
+   "id": "636218",
+   "name": "古币契约",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636218.png"
+  },
+  {
+   "id": "636101",
+   "name": "能量改造",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636101.png"
+  },
+  {
+   "id": "636217",
+   "name": "最终守卫",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636217.png"
+  },
+  {
+   "id": "636103",
+   "name": "光棱塔",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636103.png"
+  },
+  {
+   "id": "636215",
+   "name": "零钱兑换",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636215.png"
+  },
+  {
+   "id": "636105",
+   "name": "场外供能",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636105.png"
+  },
+  {
+   "id": "636106",
+   "name": "积极整备",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636106.png"
+  },
+  {
+   "id": "636213",
+   "name": "献祭之赐",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636213.png"
+  },
+  {
+   "id": "636209",
+   "name": "古币翻新",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636209.png"
+  },
+  {
+   "id": "636206",
+   "name": "传家宝",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636206.png"
+  },
+  {
+   "id": "636117",
+   "name": "智能装甲",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636117.png"
+  },
+  {
+   "id": "638004",
+   "name": "超级蓄能",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638004.png"
+  },
+  {
+   "id": "637010",
+   "name": "毒奶",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637010.png"
+  },
+  {
+   "id": "636113",
+   "name": "能源置换",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636113.png"
+  },
+  {
+   "id": "636118",
+   "name": "技能突破：亚瑟",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636118.png"
+  },
+  {
+   "id": "636203",
+   "name": "升值",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636203.png"
+  },
+  {
+   "id": "636204",
+   "name": "古币机",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636204.png"
+  },
+  {
+   "id": "636205",
+   "name": "一起发财",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636205.png"
+  },
+  {
+   "id": "636112",
+   "name": "全域共鸣",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636112.png"
+  },
+  {
+   "id": "636108",
+   "name": "双重分配",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636108.png"
+  },
+  {
+   "id": "636211",
+   "name": "自我奉献",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636211.png"
+  },
+  {
+   "id": "636107",
+   "name": "积少成多",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636107.png"
+  },
+  {
+   "id": "636214",
+   "name": "丝绸之路",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636214.png"
+  },
+  {
+   "id": "636104",
+   "name": "能量汲取",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636104.png"
+  },
+  {
+   "id": "636216",
+   "name": "千金换酒",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636216.png"
+  },
+  {
+   "id": "636102",
+   "name": "定向传输",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636102.png"
+  },
+  {
+   "id": "635046",
+   "name": "点兵点将",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/635046.png"
+  },
+  {
+   "id": "636219",
+   "name": "钱生战力",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636219.png"
+  },
+  {
+   "id": "635045",
+   "name": "三分强援",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/635045.png"
+  },
+  {
+   "id": "636220",
+   "name": "暴君归来",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636220.png"
+  },
+  {
+   "id": "636301",
+   "name": "鬼神降临",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636301.png"
+  },
+  {
+   "id": "613011",
+   "name": "无限进步",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/613011.png"
+  },
+  {
+   "id": "636303",
+   "name": "四重奏",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636303.png"
+  },
+  {
+   "id": "635043",
+   "name": "三分增援",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635043.png"
+  },
+  {
+   "id": "636305",
+   "name": "搏战",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636305.png"
+  },
+  {
+   "id": "614001",
+   "name": "资深猎头",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614001.png"
+  },
+  {
+   "id": "635040",
+   "name": "日落海强援",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635040.png"
+  },
+  {
+   "id": "636309",
+   "name": "怒涛",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636309.png"
+  },
+  {
+   "id": "635038",
+   "name": "日落海增援",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635038.png"
+  },
+  {
+   "id": "614006",
+   "name": "有舍有得",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614006.png"
+  },
+  {
+   "id": "636313",
+   "name": "控制感应",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636313.png"
+  },
+  {
+   "id": "635035",
+   "name": "大河强援",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635035.png"
+  },
+  {
+   "id": "636315",
+   "name": "三三得三",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636315.png"
+  },
+  {
+   "id": "636316",
+   "name": "挂帅上阵",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636316.png"
+  },
+  {
+   "id": "635033",
+   "name": "大河增援",
+   "group": "万象大赛",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/635033.png"
+  },
+  {
+   "id": "636318",
+   "name": "三分领袖",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636318.png"
+  },
+  {
+   "id": "681023",
+   "name": "危险数字",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681023.png"
+  },
+  {
+   "id": "636402",
+   "name": "意外之财",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636402.png"
+  },
+  {
+   "id": "636403",
+   "name": "令行如流",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636403.png"
+  },
+  {
+   "id": "636404",
+   "name": "穷兵黩武",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636404.png"
+  },
+  {
+   "id": "636406",
+   "name": "复现",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636406.png"
+  },
+  {
+   "id": "635030",
+   "name": "逐鹿强援",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635030.png"
+  },
+  {
+   "id": "636410",
+   "name": "演武",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636410.png"
+  },
+  {
+   "id": "636411",
+   "name": "罡气护体",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636411.png"
+  },
+  {
+   "id": "635028",
+   "name": "逐鹿增援",
+   "group": "万象大赛",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/635028.png"
+  },
+  {
+   "id": "681016",
+   "name": "混沌次元",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681016.png"
+  },
+  {
+   "id": "635018",
+   "name": "河洛强援",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635018.png"
+  },
+  {
+   "id": "636417",
+   "name": "春风化雨",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636417.png"
+  },
+  {
+   "id": "636418",
+   "name": "水晶穹顶",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636418.png"
+  },
+  {
+   "id": "636501",
+   "name": "望梅止渴",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636501.png"
+  },
+  {
+   "id": "636503",
+   "name": "四海来援",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636503.png"
+  },
+  {
+   "id": "636504",
+   "name": "命运图腾",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636504.png"
+  },
+  {
+   "id": "636505",
+   "name": "神明庇佑",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636505.png"
+  },
+  {
+   "id": "635016",
+   "name": "河洛增援",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635016.png"
+  },
+  {
+   "id": "636507",
+   "name": "始祖熊灵",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636507.png"
+  },
+  {
+   "id": "636508",
+   "name": "熊魂附甲",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636508.png"
+  },
+  {
+   "id": "681015",
+   "name": "补给线：登场",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681015.png"
+  },
+  {
+   "id": "635013",
+   "name": "天兵",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635013.png"
+  },
+  {
+   "id": "636511",
+   "name": "虚妄转生",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636511.png"
+  },
+  {
+   "id": "635012",
+   "name": "守护灵",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635012.png"
+  },
+  {
+   "id": "636513",
+   "name": "灵祭升华",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636513.png"
+  },
+  {
+   "id": "635001",
+   "name": "特大电池包",
+   "group": "万象大赛",
+   "sub": "第五轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第五轮拍卖",
+   "icon": "assets/talents/635001.png"
+  },
+  {
+   "id": "614007",
+   "name": "王牌部队",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/614007.png"
+  },
+  {
+   "id": "636517",
+   "name": "神鹰锻匠",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636517.png"
+  },
+  {
+   "id": "681013",
+   "name": "补给线：牺牲",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681013.png"
+  },
+  {
+   "id": "636602",
+   "name": "升格",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636602.png"
+  },
+  {
+   "id": "636603",
+   "name": "千里相聚",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636603.png"
+  },
+  {
+   "id": "636604",
+   "name": "身外身",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636604.png"
+  },
+  {
+   "id": "637001",
+   "name": "兄妹",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637001.png"
+  },
+  {
+   "id": "637003",
+   "name": "兽觉",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637003.png"
+  },
+  {
+   "id": "637004",
+   "name": "巨像",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637004.png"
+  },
+  {
+   "id": "637006",
+   "name": "舞力全开",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637006.png"
+  },
+  {
+   "id": "63700601",
+   "name": "起舞",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/63700601.png"
+  },
+  {
+   "id": "637007",
+   "name": "箭雨",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637007.png"
+  },
+  {
+   "id": "637008",
+   "name": "双生突袭",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637008.png"
+  },
+  {
+   "id": "681012",
+   "name": "补给线：整备",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681012.png"
+  },
+  {
+   "id": "636114",
+   "name": "核心裂痕",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636114.png"
+  },
+  {
+   "id": "637011",
+   "name": "逐星",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637011.png"
+  },
+  {
+   "id": "637012",
+   "name": "宝盒",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637012.png"
+  },
+  {
+   "id": "637016",
+   "name": "旋刃",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637016.png"
+  },
+  {
+   "id": "637018",
+   "name": "帝临",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/637018.png"
+  },
+  {
+   "id": "638001",
+   "name": "慕名而来",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638001.png"
+  },
+  {
+   "id": "638002",
+   "name": "狂野帷幕",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638002.png"
+  },
+  {
+   "id": "634037",
+   "name": "强者恒强",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634037.png"
+  },
+  {
+   "id": "634035",
+   "name": "随机强化",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634035.png"
+  },
+  {
+   "id": "638005",
+   "name": "镜像迷离",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638005.png"
+  },
+  {
+   "id": "638006",
+   "name": "摄人心魄",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638006.png"
+  },
+  {
+   "id": "638007",
+   "name": "控魂",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638007.png"
+  },
+  {
+   "id": "634032",
+   "name": "破败神威",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634032.png"
+  },
+  {
+   "id": "638009",
+   "name": "双生相",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638009.png"
+  },
+  {
+   "id": "638010",
+   "name": "生生不息",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/638010.png"
+  },
+  {
+   "id": "634030",
+   "name": "战略中枢",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634030.png"
+  },
+  {
+   "id": "634028",
+   "name": "虚构武装",
+   "group": "万象大赛",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/634028.png"
+  },
+  {
+   "id": "681011",
+   "name": "扩编高峰",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681011.png"
+  },
+  {
+   "id": "634014",
+   "name": "延迟满足",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/634014.png"
+  },
+  {
+   "id": "646005",
+   "name": "护命灵珠",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646005.png"
+  },
+  {
+   "id": "646006",
+   "name": "光辉圣铠",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646006.png"
+  },
+  {
+   "id": "646007",
+   "name": "魂祭绝刃",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646007.png"
+  },
+  {
+   "id": "646008",
+   "name": "根源之力",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646008.png"
+  },
+  {
+   "id": "646009",
+   "name": "灵泉项链",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646009.png"
+  },
+  {
+   "id": "646010",
+   "name": "魂灭灵冠",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646010.png"
+  },
+  {
+   "id": "633020",
+   "name": "全副武装",
+   "group": "万象大赛",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/633020.png"
+  },
+  {
+   "id": "646012",
+   "name": "强敌克星",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646012.png"
+  },
+  {
+   "id": "646013",
+   "name": "灵泉法杖",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646013.png"
+  },
+  {
+   "id": "646015",
+   "name": "鼓舞之戒",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646015.png"
+  },
+  {
+   "id": "646016",
+   "name": "梦魇之牙",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646016.png"
+  },
+  {
+   "id": "646017",
+   "name": "末世",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/646017.png"
+  },
+  {
+   "id": "633014",
+   "name": "同心协力",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/633014.png"
+  },
+  {
+   "id": "615001",
+   "name": "大明星",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/615001.png"
+  },
+  {
+   "id": "615002",
+   "name": "紧急救援",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/615002.png"
+  },
+  {
+   "id": "632012",
+   "name": "泉水",
+   "group": "万象大赛",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/632012.png"
+  },
+  {
+   "id": "615006",
+   "name": "搏命",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/615006.png"
+  },
+  {
+   "id": "671008",
+   "name": "拾荒者",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671008.png"
+  },
+  {
+   "id": "622003",
+   "name": "永不独行",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622003.png"
+  },
+  {
+   "id": "622008",
+   "name": "小咖秀",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622008.png"
+  },
+  {
+   "id": "622010",
+   "name": "中流砥柱",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/622010.png"
+  },
+  {
+   "id": "681001",
+   "name": "买橘子去",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/681001.png"
+  },
+  {
+   "id": "671013",
+   "name": "群星璀璨",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671013.png"
+  },
+  {
+   "id": "671021",
+   "name": "绝境逆袭",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671021.png"
+  },
+  {
+   "id": "623001",
+   "name": "三人游",
+   "group": "万象大赛",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/623001.png"
+  },
+  {
+   "id": "671019",
+   "name": "学霸",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671019.png"
+  },
+  {
+   "id": "671018",
+   "name": "无影手",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/671018.png"
+  },
+  {
+   "id": "664005",
+   "name": "狂欢时刻",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/664005.png"
+  },
+  {
+   "id": "662107",
+   "name": "镜花影",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/662107.png"
+  },
+  {
+   "id": "610006",
+   "name": "特权决策",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/610006.png"
+  },
+  {
+   "id": "663307",
+   "name": "惊才绝艳",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663307.png"
+  },
+  {
+   "id": "610013",
+   "name": "瓜分宝藏",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/610013.png"
+  },
+  {
+   "id": "663402",
+   "name": "寒潮之势",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663402.png"
+  },
+  {
+   "id": "665105",
+   "name": "超级连接",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/665105.png"
+  },
+  {
+   "id": "663403",
+   "name": "不朽坚冰",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663403.png"
+  },
+  {
+   "id": "663208",
+   "name": "重点照顾",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663208.png"
+  },
+  {
+   "id": "665104",
+   "name": "顿悟时刻",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/665104.png"
+  },
+  {
+   "id": "665005",
+   "name": "火力全开",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/665005.png"
+  },
+  {
+   "id": "610010",
+   "name": "即刻起舞",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/610010.png"
+  },
+  {
+   "id": "664108",
+   "name": "完美演出",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/664108.png"
+  },
+  {
+   "id": "610005",
+   "name": "万鸟朝凤",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/610005.png"
+  },
+  {
+   "id": "663905",
+   "name": "飞龙在天",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663905.png"
+  },
+  {
+   "id": "663805",
+   "name": "时光宝藏",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663805.png"
+  },
+  {
+   "id": "663207",
+   "name": "阳光普照",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663207.png"
+  },
+  {
+   "id": "663108",
+   "name": "引擎升级",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663108.png"
+  },
+  {
+   "id": "662502",
+   "name": "余音绕梁",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/662502.png"
+  },
+  {
+   "id": "662407",
+   "name": "月之特调",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/662407.png"
+  },
+  {
+   "id": "663607",
+   "name": "神之一手",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663607.png"
+  },
+  {
+   "id": "662206",
+   "name": "潮起潮落",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/662206.png"
+  },
+  {
+   "id": "664009",
+   "name": "打成一片",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/664009.png"
+  },
+  {
+   "id": "661106",
+   "name": "巨型玩偶",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/661106.png"
+  },
+  {
+   "id": "663405",
+   "name": "冰雪秘藏",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663405.png"
+  },
+  {
+   "id": "663404",
+   "name": "雪暴时刻",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663404.png"
+  },
+  {
+   "id": "661009",
+   "name": "魅力无限",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/661009.png"
+  },
+  {
+   "id": "93508",
+   "name": "便携式机关",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/93508.png"
+  },
+  {
+   "id": "660804",
+   "name": "万鸟朝凤",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/660804.png"
+  },
+  {
+   "id": "663002",
+   "name": "方天画戟",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663002.png"
+  },
+  {
+   "id": "663502",
+   "name": "成品方案",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663502.png"
+  },
+  {
+   "id": "663702",
+   "name": "作弊扭蛋",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/663702.png"
+  },
+  {
+   "id": "665202",
+   "name": "河豚书包",
+   "group": "万象大赛",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 5,
+   "stage": "初始阵容",
+   "icon": "assets/talents/665202.png"
+  },
+  {
+   "id": "636202",
+   "name": "以物易物",
+   "group": "万象大赛",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 2,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/636202.png"
+  },
+  {
+   "id": "810012",
+   "name": "多多益善",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810012.png"
+  },
+  {
+   "id": "810013",
+   "name": "逝影重聚",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810013.png"
+  },
+  {
+   "id": "810014",
+   "name": "整备之力",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810014.png"
+  },
+  {
+   "id": "810015",
+   "name": "敌后工作",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810015.png"
+  },
+  {
+   "id": "810018",
+   "name": "混搭派",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810018.png"
+  },
+  {
+   "id": "810021",
+   "name": "镜元裂生",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810021.png"
+  },
+  {
+   "id": "810022",
+   "name": "要你命一千",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810022.png"
+  },
+  {
+   "id": "810023",
+   "name": "飞流直下",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810023.png"
+  },
+  {
+   "id": "810025",
+   "name": "未雨绸缪",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810025.png"
+  },
+  {
+   "id": "810027",
+   "name": "群雄集结",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810027.png"
+  },
+  {
+   "id": "810030",
+   "name": "步步领先",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810030.png"
+  },
+  {
+   "id": "810031",
+   "name": "多样性优势",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810031.png"
+  },
+  {
+   "id": "810032",
+   "name": "无中生有",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810032.png"
+  },
+  {
+   "id": "810034",
+   "name": "同舟共济",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810034.png"
+  },
+  {
+   "id": "810038",
+   "name": "激战升华",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810038.png"
+  },
+  {
+   "id": "810039",
+   "name": "强势登场",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810039.png"
+  },
+  {
+   "id": "8100451",
+   "name": "战歌起",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/8100451.png"
+  },
+  {
+   "id": "810047",
+   "name": "矛与盾",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810047.png"
+  },
+  {
+   "id": "810048",
+   "name": "心连心",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810048.png"
+  },
+  {
+   "id": "810049",
+   "name": "养精蓄锐",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810049.png"
+  },
+  {
+   "id": "810050",
+   "name": "争锋",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810050.png"
+  },
+  {
+   "id": "810051",
+   "name": "好戏开场",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810051.png"
+  },
+  {
+   "id": "810052",
+   "name": "来才",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810052.png"
+  },
+  {
+   "id": "810053",
+   "name": "频频登场",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810053.png"
+  },
+  {
+   "id": "810054",
+   "name": "肾上腺素",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810054.png"
+  },
+  {
+   "id": "810055",
+   "name": "双生契约",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810055.png"
+  },
+  {
+   "id": "810056",
+   "name": "高效合成",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810056.png"
+  },
+  {
+   "id": "810057",
+   "name": "薪火相传",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810057.png"
+  },
+  {
+   "id": "810062",
+   "name": "卓有成效",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810062.png"
+  },
+  {
+   "id": "810063",
+   "name": "质变效应",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810063.png"
+  },
+  {
+   "id": "810064",
+   "name": "奋战",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810064.png"
+  },
+  {
+   "id": "810065",
+   "name": "进击战歌",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810065.png"
+  },
+  {
+   "id": "810066",
+   "name": "积势",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810066.png"
+  },
+  {
+   "id": "810067",
+   "name": "好战者",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810067.png"
+  },
+  {
+   "id": "810068",
+   "name": "同源庇护",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810068.png"
+  },
+  {
+   "id": "810069",
+   "name": "闪击联盟",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810069.png"
+  },
+  {
+   "id": "810070",
+   "name": "群英共鸣",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810070.png"
+  },
+  {
+   "id": "810071",
+   "name": "同阵协律",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810071.png"
+  },
+  {
+   "id": "810080",
+   "name": "融合术",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810080.png"
+  },
+  {
+   "id": "810081",
+   "name": "涅槃暴走",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810081.png"
+  },
+  {
+   "id": "810082",
+   "name": "命运法旨",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810082.png"
+  },
+  {
+   "id": "810084",
+   "name": "背水一战",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810084.png"
+  },
+  {
+   "id": "810089",
+   "name": "四英聚魂",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810089.png"
+  },
+  {
+   "id": "810090",
+   "name": "绝境援护",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810090.png"
+  },
+  {
+   "id": "810091",
+   "name": "飙！！！",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810091.png"
+  },
+  {
+   "id": "810092",
+   "name": "狂怒",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810092.png"
+  },
+  {
+   "id": "810094",
+   "name": "不稳定复生",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810094.png"
+  },
+  {
+   "id": "810101",
+   "name": "河洛策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810101.png"
+  },
+  {
+   "id": "810102",
+   "name": "无阵营策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810102.png"
+  },
+  {
+   "id": "810103",
+   "name": "三分策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810103.png"
+  },
+  {
+   "id": "810104",
+   "name": "韬略·大河策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810104.png"
+  },
+  {
+   "id": "810105",
+   "name": "韬略·日落海策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810105.png"
+  },
+  {
+   "id": "810106",
+   "name": "韬略·逐鹿策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810106.png"
+  },
+  {
+   "id": "810107",
+   "name": "闪现策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810107.png"
+  },
+  {
+   "id": "810201",
+   "name": "契约·起舞",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810201.png"
+  },
+  {
+   "id": "810203",
+   "name": "契约·巨像",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810203.png"
+  },
+  {
+   "id": "810204",
+   "name": "契约·箭雨",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810204.png"
+  },
+  {
+   "id": "810206",
+   "name": "契约·崛起",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810206.png"
+  },
+  {
+   "id": "810208",
+   "name": "契约·兽觉",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810208.png"
+  },
+  {
+   "id": "810212",
+   "name": "狂欢·夺取",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810212.png"
+  },
+  {
+   "id": "810214",
+   "name": "游侠茶馆",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810214.png"
+  },
+  {
+   "id": "810215",
+   "name": "战利品",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810215.png"
+  },
+  {
+   "id": "810216",
+   "name": "聚集地",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810216.png"
+  },
+  {
+   "id": "810217",
+   "name": "差额晋升",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810217.png"
+  },
+  {
+   "id": "810218",
+   "name": "灵魂反哺",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810218.png"
+  },
+  {
+   "id": "810219",
+   "name": "契约·破万法",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810219.png"
+  },
+  {
+   "id": "810220",
+   "name": "契约·天行健",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810220.png"
+  },
+  {
+   "id": "810221",
+   "name": "契约·通天途",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810221.png"
+  },
+  {
+   "id": "810224",
+   "name": "猪之怒",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810224.png"
+  },
+  {
+   "id": "810226",
+   "name": "陷阵之志",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810226.png"
+  },
+  {
+   "id": "810227",
+   "name": "同气连枝",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810227.png"
+  },
+  {
+   "id": "810228",
+   "name": "馈赠传承",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810228.png"
+  },
+  {
+   "id": "810229",
+   "name": "衍生不灭",
+   "group": "钻石狂潮",
+   "sub": "第一轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第一轮拍卖",
+   "icon": "assets/talents/810229.png"
+  },
+  {
+   "id": "810230",
+   "name": "草根策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810230.png"
+  },
+  {
+   "id": "810232",
+   "name": "夺取策援",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810232.png"
+  },
+  {
+   "id": "810233",
+   "name": "契约·兄妹",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810233.png"
+  },
+  {
+   "id": "810234",
+   "name": "契约·毒奶",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810234.png"
+  },
+  {
+   "id": "810235",
+   "name": "契约·逐星",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810235.png"
+  },
+  {
+   "id": "810236",
+   "name": "契约·宝盒",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810236.png"
+  },
+  {
+   "id": "810237",
+   "name": "契约·旋刃",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810237.png"
+  },
+  {
+   "id": "810238",
+   "name": "河洛助力",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810238.png"
+  },
+  {
+   "id": "810239",
+   "name": "三分助力",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810239.png"
+  },
+  {
+   "id": "810240",
+   "name": "大河助力",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810240.png"
+  },
+  {
+   "id": "810241",
+   "name": "日落海助力",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810241.png"
+  },
+  {
+   "id": "810242",
+   "name": "逐鹿助力",
+   "group": "钻石狂潮",
+   "sub": "初始阵容",
+   "faction": "",
+   "quality": 3,
+   "stage": "初始阵容",
+   "icon": "assets/talents/810242.png"
+  },
+  {
+   "id": "8100281",
+   "name": "即刻闪耀",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/8100281.png"
+  },
+  {
+   "id": "8100781",
+   "name": "统御全军",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/8100781.png"
+  },
+  {
+   "id": "8102251",
+   "name": "不朽之躯",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/8102251.png"
+  },
+  {
+   "id": "8100851",
+   "name": "究极虹吸",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/8100851.png"
+  },
+  {
+   "id": "8100861",
+   "name": "神性火花",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/8100861.png"
+  },
+  {
+   "id": "8100951",
+   "name": "战意沸腾",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/8100951.png"
+  },
+  {
+   "id": "8100881",
+   "name": "本源共鸣",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/8100881.png"
+  },
+  {
+   "id": "810243",
+   "name": "万法归一",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810243.png"
+  },
+  {
+   "id": "810244",
+   "name": "众志成城",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810244.png"
+  },
+  {
+   "id": "810245",
+   "name": "齐心协力",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810245.png"
+  },
+  {
+   "id": "810246",
+   "name": "战意源泉",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810246.png"
+  },
+  {
+   "id": "810247",
+   "name": "聚沙成塔",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810247.png"
+  },
+  {
+   "id": "810248",
+   "name": "出类拔萃",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810248.png"
+  },
+  {
+   "id": "810249",
+   "name": "寸劲爆发",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810249.png"
+  },
+  {
+   "id": "810259",
+   "name": "契约·共振",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810259.png"
+  },
+  {
+   "id": "810260",
+   "name": "借势",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810260.png"
+  },
+  {
+   "id": "810261",
+   "name": "众望所归",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810261.png"
+  },
+  {
+   "id": "810262",
+   "name": "越战越勇",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810262.png"
+  },
+  {
+   "id": "810263",
+   "name": "循环往复",
+   "group": "钻石狂潮",
+   "sub": "第二轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第二轮拍卖",
+   "icon": "assets/talents/810263.png"
+  },
+  {
+   "id": "810264",
+   "name": "越挫越勇",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810264.png"
+  },
+  {
+   "id": "810265",
+   "name": "舍身反哺",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810265.png"
+  },
+  {
+   "id": "810266",
+   "name": "画龙点睛",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810266.png"
+  },
+  {
+   "id": "810267",
+   "name": "同阶共鸣",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810267.png"
+  },
+  {
+   "id": "810268",
+   "name": "枕戈待旦",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810268.png"
+  },
+  {
+   "id": "810269",
+   "name": "超级升格",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810269.png"
+  },
+  {
+   "id": "810270",
+   "name": "偷天换日",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810270.png"
+  },
+  {
+   "id": "810271",
+   "name": "神机",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810271.png"
+  },
+  {
+   "id": "810272",
+   "name": "乘胜追击",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810272.png"
+  },
+  {
+   "id": "810273",
+   "name": "一鼓作气",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810273.png"
+  },
+  {
+   "id": "810274",
+   "name": "好戏连台",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810274.png"
+  },
+  {
+   "id": "810275",
+   "name": "水涨船高",
+   "group": "钻石狂潮",
+   "sub": "第四轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第四轮拍卖",
+   "icon": "assets/talents/810275.png"
+  },
+  {
+   "id": "810277",
+   "name": "实转临境",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810277.png"
+  },
+  {
+   "id": "810279",
+   "name": "共鸣核心",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810279.png"
+  },
+  {
+   "id": "810280",
+   "name": "图腾长歌",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810280.png"
+  },
+  {
+   "id": "810281",
+   "name": "兵法大成",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810281.png"
+  },
+  {
+   "id": "810282",
+   "name": "无冕之王",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810282.png"
+  },
+  {
+   "id": "810284",
+   "name": "怒涛喷涌",
+   "group": "钻石狂潮",
+   "sub": "第六轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第六轮拍卖",
+   "icon": "assets/talents/810284.png"
+  },
+  {
+   "id": "810285",
+   "name": "甲胄加身",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810285.png"
+  },
+  {
+   "id": "810286",
+   "name": "破盾反震",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810286.png"
+  },
+  {
+   "id": "810287",
+   "name": "战前淬体",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810287.png"
+  },
+  {
+   "id": "810288",
+   "name": "积微成著",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810288.png"
+  },
+  {
+   "id": "810289",
+   "name": "图穷匕见",
+   "group": "钻石狂潮",
+   "sub": "第七轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第七轮拍卖",
+   "icon": "assets/talents/810289.png"
+  },
+  {
+   "id": "810290",
+   "name": "潮汐轰鸣",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810290.png"
+  },
+  {
+   "id": "810291",
+   "name": "越阶登顶",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810291.png"
+  },
+  {
+   "id": "810293",
+   "name": "万魂归一",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810293.png"
+  },
+  {
+   "id": "810294",
+   "name": "前仆后继",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810294.png"
+  },
+  {
+   "id": "810295",
+   "name": "拟态",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810295.png"
+  },
+  {
+   "id": "810296",
+   "name": "披挂上阵",
+   "group": "钻石狂潮",
+   "sub": "第三轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第三轮拍卖",
+   "icon": "assets/talents/810296.png"
+  },
+  {
+   "id": "810297",
+   "name": "奇门遁甲",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810297.png"
+  },
+  {
+   "id": "810292",
+   "name": "熊灵降世",
+   "group": "钻石狂潮",
+   "sub": "第八轮拍卖",
+   "faction": "",
+   "quality": 3,
+   "stage": "第八轮拍卖",
+   "icon": "assets/talents/810292.png"
+  }
+ ],
+ "effects": [
+  {
+   "id": "7038",
+   "name": "吸纳人才",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/talents/7038.png"
+  },
+  {
+   "id": "7051",
+   "name": "1阶英雄兑换券",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/talents/7051.png"
+  },
+  {
+   "id": "7059",
+   "name": "研读会",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/talents/7059.png"
+  },
+  {
+   "id": "7002",
+   "name": "高级人才",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/talents/7002.png"
+  },
+  {
+   "id": "313001",
+   "name": "援护战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/talents/313001.png"
+  },
+  {
+   "id": "311002",
+   "name": "古币",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/talents/311002.png"
+  },
+  {
+   "id": "7087",
+   "name": "惊喜补贴",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 1,
+   "stage": "",
+   "icon": "assets/talents/7087.png"
+  },
+  {
+   "id": "7541",
+   "name": "跳级",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7541.png"
+  },
+  {
+   "id": "7523",
+   "name": "图腾仪式",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7523.png"
+  },
+  {
+   "id": "7519",
+   "name": "2阶英雄",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7519.png"
+  },
+  {
+   "id": "7502",
+   "name": "古币多多",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7502.png"
+  },
+  {
+   "id": "307001",
+   "name": "弦音",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/307001.png"
+  },
+  {
+   "id": "7052",
+   "name": "2阶英雄兑换券",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7052.png"
+  },
+  {
+   "id": "7073",
+   "name": "临阵磨枪",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7073.png"
+  },
+  {
+   "id": "7074",
+   "name": "唤醒",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7074.png"
+  },
+  {
+   "id": "313013",
+   "name": "演练战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/313013.png"
+  },
+  {
+   "id": "313011",
+   "name": "推演战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/313011.png"
+  },
+  {
+   "id": "313007",
+   "name": "特训战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/313007.png"
+  },
+  {
+   "id": "313003",
+   "name": "招募战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/313003.png"
+  },
+  {
+   "id": "7040",
+   "name": "简易协作",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 2,
+   "stage": "",
+   "icon": "assets/talents/7040.png"
+  },
+  {
+   "id": "311003",
+   "name": "精致古币",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/311003.png"
+  },
+  {
+   "id": "7511",
+   "name": "无阵营征召令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7511.png"
+  },
+  {
+   "id": "7062",
+   "name": "精密协作",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7062.png"
+  },
+  {
+   "id": "7061",
+   "name": "经典研读会",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7061.png"
+  },
+  {
+   "id": "7537",
+   "name": "八方来援",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7537.png"
+  },
+  {
+   "id": "7053",
+   "name": "3阶英雄兑换券",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7053.png"
+  },
+  {
+   "id": "7533",
+   "name": "武装之力",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7533.png"
+  },
+  {
+   "id": "7041",
+   "name": "遗志",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7041.png"
+  },
+  {
+   "id": "7037",
+   "name": "呼朋唤友",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7037.png"
+  },
+  {
+   "id": "7513",
+   "name": "整备高手",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7513.png"
+  },
+  {
+   "id": "7512",
+   "name": "登场人物",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7512.png"
+  },
+  {
+   "id": "7063",
+   "name": "广纳良才",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7063.png"
+  },
+  {
+   "id": "7510",
+   "name": "大河流域征召令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7510.png"
+  },
+  {
+   "id": "7509",
+   "name": "日落海征召令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7509.png"
+  },
+  {
+   "id": "7508",
+   "name": "逐鹿征召令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7508.png"
+  },
+  {
+   "id": "7507",
+   "name": "三分征召令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7507.png"
+  },
+  {
+   "id": "7506",
+   "name": "河洛征召令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7506.png"
+  },
+  {
+   "id": "7505",
+   "name": "换帅",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7505.png"
+  },
+  {
+   "id": "7032",
+   "name": "照影",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7032.png"
+  },
+  {
+   "id": "7501",
+   "name": "助力核心",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7501.png"
+  },
+  {
+   "id": "7088",
+   "name": "超级补贴",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 3,
+   "stage": "",
+   "icon": "assets/talents/7088.png"
+  },
+  {
+   "id": "7536",
+   "name": "夺取之术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7536.png"
+  },
+  {
+   "id": "7521",
+   "name": "4阶英雄",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7521.png"
+  },
+  {
+   "id": "313014",
+   "name": "高阶演练战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/313014.png"
+  },
+  {
+   "id": "7081",
+   "name": "武装重构",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7081.png"
+  },
+  {
+   "id": "7503",
+   "name": "阵营祝福",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7503.png"
+  },
+  {
+   "id": "7504",
+   "name": "发号施令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7504.png"
+  },
+  {
+   "id": "313010",
+   "name": "高阶招募战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/313010.png"
+  },
+  {
+   "id": "313009",
+   "name": "高阶特训战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/313009.png"
+  },
+  {
+   "id": "313008",
+   "name": "高阶援护战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/313008.png"
+  },
+  {
+   "id": "7054",
+   "name": "4阶英雄兑换券",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7054.png"
+  },
+  {
+   "id": "7066",
+   "name": "扶倾济弱",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7066.png"
+  },
+  {
+   "id": "307002",
+   "name": "妙音",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/307002.png"
+  },
+  {
+   "id": "7540",
+   "name": "乱世",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7540.png"
+  },
+  {
+   "id": "7538",
+   "name": "战前宣誓",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7538.png"
+  },
+  {
+   "id": "7535",
+   "name": "逍遥自在",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7535.png"
+  },
+  {
+   "id": "7514",
+   "name": "牺牲品",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7514.png"
+  },
+  {
+   "id": "7515",
+   "name": "闪现突击者",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7515.png"
+  },
+  {
+   "id": "7516",
+   "name": "开团号令",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7516.png"
+  },
+  {
+   "id": "7529",
+   "name": "远洋宝藏",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "日落海",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7529.png"
+  },
+  {
+   "id": "7534",
+   "name": "因材施教",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7534.png"
+  },
+  {
+   "id": "7083",
+   "name": "传承",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7083.png"
+  },
+  {
+   "id": "313012",
+   "name": "高阶推演战术",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/313012.png"
+  },
+  {
+   "id": "7525",
+   "name": "度命之护",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "河洛",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7525.png"
+  },
+  {
+   "id": "7089",
+   "name": "武装分解",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7089.png"
+  },
+  {
+   "id": "7530",
+   "name": "久经沙场",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7530.png"
+  },
+  {
+   "id": "7531",
+   "name": "机关秘典",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "逐鹿",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7531.png"
+  },
+  {
+   "id": "7532",
+   "name": "图腾祝福",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "大河流域",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7532.png"
+  },
+  {
+   "id": "7090",
+   "name": "珍品宝箱",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7090.png"
+  },
+  {
+   "id": "7085",
+   "name": "移花接木",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7085.png"
+  },
+  {
+   "id": "7522",
+   "name": "5阶英雄",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "无阵营",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7522.png"
+  },
+  {
+   "id": "7055",
+   "name": "5阶英雄兑换券",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7055.png"
+  },
+  {
+   "id": "7076",
+   "name": "有福同享",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7076.png"
+  },
+  {
+   "id": "7064",
+   "name": "求贤",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7064.png"
+  },
+  {
+   "id": "7539",
+   "name": "奇谋",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "三分之地",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7539.png"
+  },
+  {
+   "id": "10403",
+   "name": "开局狂飙",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/10403.png"
+  },
+  {
+   "id": "7075",
+   "name": "能量大爆炸",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7075.png"
+  },
+  {
+   "id": "7079",
+   "name": "集体唤醒",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7079.png"
+  },
+  {
+   "id": "7080",
+   "name": "全军动员",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7080.png"
+  },
+  {
+   "id": "7082",
+   "name": "精选武装",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7082.png"
+  },
+  {
+   "id": "7107",
+   "name": "众星闪耀",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7107.png"
+  },
+  {
+   "id": "7084",
+   "name": "展翅腾飞",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7084.png"
+  },
+  {
+   "id": "7109",
+   "name": "军械库",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7109.png"
+  },
+  {
+   "id": "10404",
+   "name": "众星拱月",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/10404.png"
+  },
+  {
+   "id": "7108",
+   "name": "神兵天降",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7108.png"
+  },
+  {
+   "id": "7111",
+   "name": "呼风唤雨",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7111.png"
+  },
+  {
+   "id": "7102",
+   "name": "破境之证",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7102.png"
+  },
+  {
+   "id": "7123",
+   "name": "天籁琴音",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7123.png"
+  },
+  {
+   "id": "7112",
+   "name": "绝处逢生",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7112.png"
+  },
+  {
+   "id": "7113",
+   "name": "化铁为金",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7113.png"
+  },
+  {
+   "id": "7104",
+   "name": "超级复印机",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7104.png"
+  },
+  {
+   "id": "7115",
+   "name": "一线生机",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7115.png"
+  },
+  {
+   "id": "7116",
+   "name": "能量超新星",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7116.png"
+  },
+  {
+   "id": "7120",
+   "name": "扶摇直上",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7120.png"
+  },
+  {
+   "id": "7106",
+   "name": "狂飙三倍速",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7106.png"
+  },
+  {
+   "id": "7105",
+   "name": "四人同行",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7105.png"
+  },
+  {
+   "id": "7121",
+   "name": "新生力量",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7121.png"
+  },
+  {
+   "id": "7122",
+   "name": "沧海拾遗",
+   "group": "万象大赛·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 6,
+   "stage": "",
+   "icon": "assets/talents/7122.png"
+  },
+  {
+   "id": "7081",
+   "name": "武装重构",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 4,
+   "stage": "",
+   "icon": "assets/talents/7081.png"
+  },
+  {
+   "id": "7089",
+   "name": "武装分解",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/7089.png"
+  },
+  {
+   "id": "810028",
+   "name": "超新星闪耀",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810028.png"
+  },
+  {
+   "id": "810045",
+   "name": "战歌",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810045.png"
+  },
+  {
+   "id": "810085",
+   "name": "时光虹吸",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810085.png"
+  },
+  {
+   "id": "810086",
+   "name": "登神之路",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810086.png"
+  },
+  {
+   "id": "810095",
+   "name": "激昂奋战",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810095.png"
+  },
+  {
+   "id": "810225",
+   "name": "飞升",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810225.png"
+  },
+  {
+   "id": "810300",
+   "name": "兵贵神速",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810300.png"
+  },
+  {
+   "id": "8100521",
+   "name": "招才引援",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8100521.png"
+  },
+  {
+   "id": "8100632",
+   "name": "突破",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8100632.png"
+  },
+  {
+   "id": "8101011",
+   "name": "河洛援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8101011.png"
+  },
+  {
+   "id": "8101021",
+   "name": "无阵营援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8101021.png"
+  },
+  {
+   "id": "8101031",
+   "name": "三分援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8101031.png"
+  },
+  {
+   "id": "8101041",
+   "name": "强·大河援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8101041.png"
+  },
+  {
+   "id": "8101051",
+   "name": "强·日落海援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8101051.png"
+  },
+  {
+   "id": "8101061",
+   "name": "强·逐鹿援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8101061.png"
+  },
+  {
+   "id": "8101071",
+   "name": "闪现援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8101071.png"
+  },
+  {
+   "id": "8102321",
+   "name": "夺取援兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102321.png"
+  },
+  {
+   "id": "8102881",
+   "name": "蚕食",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102881.png"
+  },
+  {
+   "id": "8102891",
+   "name": "潜影袭击",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102891.png"
+  },
+  {
+   "id": "8102911",
+   "name": "越阶登顶",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102911.png"
+  },
+  {
+   "id": "8102981",
+   "name": "一鸣惊人",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102981.png"
+  },
+  {
+   "id": "8102982",
+   "name": "奇兵天降",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102982.png"
+  },
+  {
+   "id": "8102983",
+   "name": "友情援护",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102983.png"
+  },
+  {
+   "id": "8102984",
+   "name": "拔毫为兵",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102984.png"
+  },
+  {
+   "id": "8102985",
+   "name": "金刚不坏",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102985.png"
+  },
+  {
+   "id": "8102986",
+   "name": "好运连连",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102986.png"
+  },
+  {
+   "id": "8102991",
+   "name": "堆雪人",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102991.png"
+  },
+  {
+   "id": "810078",
+   "name": "军团进化",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/810078.png"
+  },
+  {
+   "id": "8102471",
+   "name": "点金",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102471.png"
+  },
+  {
+   "id": "8102481",
+   "name": "共鸣",
+   "group": "钻石狂潮·效果牌",
+   "sub": "",
+   "faction": "通用",
+   "quality": 5,
+   "stage": "",
+   "icon": "assets/talents/8102481.png"
+  }
+ ],
+ "packs": [
+  {
+   "id": "101",
+   "name": "逆天改命(百里玄策)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/101.png"
+  },
+  {
+   "id": "102",
+   "name": "逆天改命(狄仁杰)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/102.png"
+  },
+  {
+   "id": "103",
+   "name": "逆天改命(沈梦溪)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/103.png"
+  },
+  {
+   "id": "104",
+   "name": "逆天改命(铠)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/104.png"
+  },
+  {
+   "id": "105",
+   "name": "逆天改命(百里守约)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/105.png"
+  },
+  {
+   "id": "106",
+   "name": "逆天改命(米莱狄)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "无阵营",
+    "日落海"
+   ],
+   "icon": "assets/packs/106.png"
+  },
+  {
+   "id": "107",
+   "name": "逆天改命(安琪拉)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "日落海"
+   ],
+   "icon": "assets/packs/107.png"
+  },
+  {
+   "id": "108",
+   "name": "逆天改命(马可波罗)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "日落海"
+   ],
+   "icon": "assets/packs/108.png"
+  },
+  {
+   "id": "109",
+   "name": "逆天改命(姬小满)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "无阵营",
+    "日落海"
+   ],
+   "icon": "assets/packs/109.png"
+  },
+  {
+   "id": "110",
+   "name": "逆天改命(马超)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "三分之地"
+   ],
+   "icon": "assets/packs/110.png"
+  },
+  {
+   "id": "111",
+   "name": "逆天改命(赵云)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "三分之地"
+   ],
+   "icon": "assets/packs/111.png"
+  },
+  {
+   "id": "112",
+   "name": "逆天改命(大乔)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "三分之地"
+   ],
+   "icon": "assets/packs/112.png"
+  },
+  {
+   "id": "113",
+   "name": "逆天改命(貂蝉)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "三分之地"
+   ],
+   "icon": "assets/packs/113.png"
+  },
+  {
+   "id": "114",
+   "name": "逆天改命(老夫子)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "逐鹿"
+   ],
+   "icon": "assets/packs/114.png"
+  },
+  {
+   "id": "115",
+   "name": "逆天改命(蒙恬)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "无阵营",
+    "逐鹿"
+   ],
+   "icon": "assets/packs/115.png"
+  },
+  {
+   "id": "116",
+   "name": "逆天改命(芈月)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "逐鹿"
+   ],
+   "icon": "assets/packs/116.png"
+  },
+  {
+   "id": "117",
+   "name": "逆天改命(镜)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "逐鹿"
+   ],
+   "icon": "assets/packs/117.png"
+  },
+  {
+   "id": "118",
+   "name": "逆天改命(孙膑)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "逐鹿"
+   ],
+   "icon": "assets/packs/118.png"
+  },
+  {
+   "id": "119",
+   "name": "逆天改命(虞姬)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "大河流域"
+   ],
+   "icon": "assets/packs/119.png"
+  },
+  {
+   "id": "120",
+   "name": "逆天改命(云中君)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "大河流域"
+   ],
+   "icon": "assets/packs/120.png"
+  },
+  {
+   "id": "121",
+   "name": "逆天改命(始祖熊灵)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "大河流域"
+   ],
+   "icon": "assets/packs/121.png"
+  },
+  {
+   "id": "122",
+   "name": "逆天改命(裴擒虎)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "无阵营"
+   ],
+   "icon": "assets/packs/122.png"
+  },
+  {
+   "id": "123",
+   "name": "逆天改命(阿轲)",
+   "group": "逆天改命卡包",
+   "factions": [
+    "无阵营"
+   ],
+   "icon": "assets/packs/123.png"
+  },
+  {
+   "id": "124",
+   "name": "河洛(李白)",
+   "group": "阵营卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/124.png"
+  },
+  {
+   "id": "125",
+   "name": "河洛(李信)",
+   "group": "阵营卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/125.png"
+  },
+  {
+   "id": "126",
+   "name": "日落海(艾琳)",
+   "group": "阵营卡包",
+   "factions": [
+    "日落海"
+   ],
+   "icon": "assets/packs/126.png"
+  },
+  {
+   "id": "128",
+   "name": "三分(诸葛亮)",
+   "group": "阵营卡包",
+   "factions": [
+    "三分之地"
+   ],
+   "icon": "assets/packs/128.png"
+  },
+  {
+   "id": "129",
+   "name": "三分(甄姬)",
+   "group": "阵营卡包",
+   "factions": [
+    "三分之地"
+   ],
+   "icon": "assets/packs/129.png"
+  },
+  {
+   "id": "130",
+   "name": "逐鹿(蒙犽)",
+   "group": "阵营卡包",
+   "factions": [
+    "逐鹿"
+   ],
+   "icon": "assets/packs/130.png"
+  },
+  {
+   "id": "131",
+   "name": "逐鹿(嬴政)",
+   "group": "阵营卡包",
+   "factions": [
+    "逐鹿"
+   ],
+   "icon": "assets/packs/131.png"
+  },
+  {
+   "id": "132",
+   "name": "逐鹿(扁鹊)",
+   "group": "阵营卡包",
+   "factions": [
+    "逐鹿"
+   ],
+   "icon": "assets/packs/132.png"
+  },
+  {
+   "id": "134",
+   "name": "大河(刘邦)",
+   "group": "阵营卡包",
+   "factions": [
+    "大河流域",
+    "逐鹿"
+   ],
+   "icon": "assets/packs/134.png"
+  },
+  {
+   "id": "136",
+   "name": "夺取(猪八戒)",
+   "group": "夺取卡包",
+   "factions": [
+    "无阵营"
+   ],
+   "icon": "assets/packs/136.png"
+  },
+  {
+   "id": "137",
+   "name": "夺取(孙悟空)",
+   "group": "夺取卡包",
+   "factions": [
+    "无阵营"
+   ],
+   "icon": "assets/packs/137.png"
+  },
+  {
+   "id": "138",
+   "name": "契约·起舞(三分)",
+   "group": "契约卡包",
+   "factions": [
+    "三分之地",
+    "河洛"
+   ],
+   "icon": "assets/packs/138.png"
+  },
+  {
+   "id": "139",
+   "name": "契约·巨像(逐鹿)",
+   "group": "契约卡包",
+   "factions": [
+    "无阵营",
+    "日落海",
+    "逐鹿"
+   ],
+   "icon": "assets/packs/139.png"
+  },
+  {
+   "id": "140",
+   "name": "契约·箭雨(大河)",
+   "group": "契约卡包",
+   "factions": [
+    "大河流域",
+    "无阵营"
+   ],
+   "icon": "assets/packs/140.png"
+  },
+  {
+   "id": "142",
+   "name": "契约·崛起(日落海)",
+   "group": "契约卡包",
+   "factions": [
+    "日落海",
+    "河洛"
+   ],
+   "icon": "assets/packs/142.png"
+  },
+  {
+   "id": "144",
+   "name": "契约·兽觉(闪现)",
+   "group": "契约卡包",
+   "factions": [
+    "大河流域",
+    "无阵营"
+   ],
+   "icon": "assets/packs/144.png"
+  },
+  {
+   "id": "145",
+   "name": "契约·兄妹(日落海)",
+   "group": "契约卡包",
+   "factions": [
+    "日落海",
+    "河洛"
+   ],
+   "icon": "assets/packs/145.png"
+  },
+  {
+   "id": "146",
+   "name": "契约·毒奶(三分)",
+   "group": "契约卡包",
+   "factions": [
+    "三分之地",
+    "逐鹿"
+   ],
+   "icon": "assets/packs/146.png"
+  },
+  {
+   "id": "147",
+   "name": "契约·毒奶(逐鹿)",
+   "group": "契约卡包",
+   "factions": [
+    "三分之地",
+    "逐鹿"
+   ],
+   "icon": "assets/packs/147.png"
+  },
+  {
+   "id": "148",
+   "name": "契约·逐星(河洛)",
+   "group": "契约卡包",
+   "factions": [
+    "河洛",
+    "逐鹿"
+   ],
+   "icon": "assets/packs/148.png"
+  },
+  {
+   "id": "149",
+   "name": "契约·宝盒(日落海)",
+   "group": "契约卡包",
+   "factions": [
+    "无阵营",
+    "日落海"
+   ],
+   "icon": "assets/packs/149.png"
+  },
+  {
+   "id": "150",
+   "name": "契约·旋刃(河洛)",
+   "group": "契约卡包",
+   "factions": [
+    "无阵营",
+    "河洛"
+   ],
+   "icon": "assets/packs/150.png"
+  },
+  {
+   "id": "151",
+   "name": "草根狂潮(狄仁杰)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/151.png"
+  },
+  {
+   "id": "152",
+   "name": "草根狂潮(沈梦溪)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/152.png"
+  },
+  {
+   "id": "153",
+   "name": "草根狂潮(铠)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/153.png"
+  },
+  {
+   "id": "154",
+   "name": "草根狂潮(百里守约)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "河洛"
+   ],
+   "icon": "assets/packs/154.png"
+  },
+  {
+   "id": "155",
+   "name": "草根狂潮(安琪拉)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "日落海"
+   ],
+   "icon": "assets/packs/155.png"
+  },
+  {
+   "id": "156",
+   "name": "草根狂潮(马可波罗)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "日落海"
+   ],
+   "icon": "assets/packs/156.png"
+  },
+  {
+   "id": "157",
+   "name": "草根狂潮(马超)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "三分之地"
+   ],
+   "icon": "assets/packs/157.png"
+  },
+  {
+   "id": "158",
+   "name": "草根狂潮(蒙恬)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "无阵营",
+    "日落海",
+    "逐鹿"
+   ],
+   "icon": "assets/packs/158.png"
+  },
+  {
+   "id": "159",
+   "name": "草根狂潮(虞姬)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "大河流域"
+   ],
+   "icon": "assets/packs/159.png"
+  },
+  {
+   "id": "160",
+   "name": "草根狂潮(裴擒虎)",
+   "group": "草根狂潮卡包",
+   "factions": [
+    "无阵营"
+   ],
+   "icon": "assets/packs/160.png"
+  }
+ ]
+}

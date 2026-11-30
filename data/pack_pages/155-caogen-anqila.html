@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>钻石狂潮·草根狂潮(安琪拉)</title>
+<style>:root{
+  --bg:#F7F8FA;
+  --top:#1D3558;
+  --flow:#F7F8FA;
+  --text:#1C1B1A;
+  --lead:#F3EEE6;
+  --muted:#6B6864;
+  --card:#FFFFFF;
+  --line:#E6E2DA;
+  --ss:#E03131;
+  --zb:#FFC94D;
+  --em:#8A5A00;
+  --em-top:#D4B46A;
+  --una:#3F3F3F;
+  --heluo:#c45a4e;
+  --riluo:#3d6eb8;
+  --dahe:#3d8f5c;
+  --una-lead:#E6E4E0;
+  --heluo-lead:#F0B4AC;
+  --riluo-lead:#A3C4F0;
+  --dahe-lead:#A3E0BC;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{
+  margin:0;height:100%;background:var(--bg);color:var(--text);
+  font:15px/1.4 "PingFang SC","HarmonyOS Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  overflow:hidden;color-scheme:light;
+}
+.app{
+  height:100dvh;height:100svh;
+  display:flex;flex-direction:column;
+  padding:env(safe-area-inset-top,8px) 8px env(safe-area-inset-bottom,16px);
+  background:var(--bg);
+}
+.top{
+  flex:0 0 auto;
+  position:relative;
+  margin:0;
+  background:var(--top);
+  border:0;
+  border-radius:10px;
+  box-shadow:0 1px 3px rgba(29,53,88,.18);
+  padding:0 0 4px;
+}
+.top::before{
+  content:"";
+  position:absolute;
+  inset:8px;
+  border:2px solid var(--em-top);
+  border-radius:6px;
+  pointer-events:none;
+}
+.top::after{content:none;}
+.lead{
+  flex:0 0 auto;
+  background:transparent;
+  padding:16px 16px 10px 16px;
+  border:0;
+  color:var(--lead);
+  font-size:16px;line-height:1.45;font-weight:700;
+}
+.lead .em-need,.lead .em-pri{color:var(--em-top)}
+.equip{
+  flex:0 0 auto;
+  max-height:45dvh;
+  overflow-x:hidden;overflow-y:auto;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  background:transparent;
+  border-bottom:0;
+  padding:0 16px 16px 16px;
+  scrollbar-width:thin;
+  scrollbar-color:#8A98AE #1D3558;
+}
+.layer{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:6px 8px;
+  margin-bottom:5px;
+}
+.layer:last-child{margin-bottom:0}
+.layer-k{
+  color:var(--muted);
+  font-size:12px;
+  letter-spacing:.04em;
+  margin-bottom:4px;
+  line-height:1.3;
+}
+.layer-body,.build{
+  font-size:14px;
+  line-height:1.36;
+}
+.build + .build{margin-top:4px}
+.flow{
+  flex:1 1 auto;
+  min-height:0;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  background:transparent;
+  padding:8px 4px 24px;
+}
+.step{
+  display:flex;align-items:flex-start;gap:10px;
+  width:100%;margin:0;padding:11px 12px;min-height:44px;
+  border:0;border-bottom:1px solid var(--line);
+  background:transparent;color:var(--text);
+  font:inherit;text-align:left;cursor:pointer;
+  user-select:none;
+}
+.step:active{background:#EEEFF2}
+.mark{
+  flex:0 0 20px;width:20px;height:20px;margin-top:2px;
+  border:1.5px solid var(--muted);border-radius:50%;
+  background:transparent;position:relative;
+}
+.step.done{opacity:.35}
+.step.done .body{text-decoration:line-through;text-decoration-color:#9A9690}
+.step.done .mark{
+  background:#1C1B1A;border-color:#1C1B1A;
+}
+.step.done .mark::after{
+  content:"";
+  position:absolute;left:5px;top:2px;
+  width:6px;height:10px;
+  border:solid #F7F8FA;border-width:0 2px 2px 0;
+  transform:rotate(45deg);
+}
+.body{flex:1;min-width:0}
+.nm{
+  font-weight:700;
+  background:none !important;
+}
+.nm.heluo{color:var(--heluo)}
+.nm.riluo{color:var(--riluo)}
+.nm.dahe{color:var(--dahe)}
+.nm.una{color:var(--una)}
+.lead .nm.heluo{color:var(--heluo-lead)}
+.lead .nm.riluo{color:var(--riluo-lead)}
+.lead .nm.dahe{color:var(--dahe-lead)}
+.lead .nm.una{color:var(--una-lead)}
+.ico{
+  width:16px;height:16px;object-fit:cover;
+  vertical-align:-3px;margin-right:2px;
+  display:inline-block;
+}
+.ico-eq{border-radius:50%}
+.eq .ico{margin-right:3px}
+.nm,.eq{white-space:nowrap}
+.chip{
+  display:inline-block;
+  padding:0 6px;margin:0 1px;
+  border-radius:999px;
+  font-size:12px;line-height:1.6;
+  font-weight:700;vertical-align:2px;
+}
+.chip-ss{background:#E03131;color:#fff}
+.chip-zb{background:#FFC94D;color:#000}
+.em-need,.em-pri{
+  color:var(--em);font-weight:700;
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <div class="lead">主养<span class="nm riluo">安琪拉</span>：整备+点金堆等级，5 拍魔道之石定生死，7 拍共鸣核心转真伤。</div>
+    <section class="equip" id="equip"><div class="layer"><div class="layer-k">成装（共 7）</div><div class="build"><span class="nm riluo">安琪拉</span>：<span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">炽热支配者</span> / <span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">法源之杯</span> / <span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">虚无法杖</span></div><div class="build"><span class="nm riluo">亚瑟</span>：<span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">霸者重铠</span> / <span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">反伤重甲</span></div><div class="build"><span class="nm riluo">朵莉亚</span>：<span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,UklGRoIHAABXRUJQVlA4WAoAAAAQAAAAPwAAPwAAQUxQSGMCAAABkCPbtupG5773NAVzzvYQ3DAPY4gp5ZYjwTCaO2aGzEwzYCbJ/v/dWyX8/93qPCIYBkDaBmK0e7fQE5CAxgGg3pHcx53jEkvpeOdjbqSXADhCAJIF7LPiWkmasLSaf+oAm76wQNf8plToY++5CvaVXZAKt+bbAJsOhtCWPRHhyHOzjn3EIsfLrSCTAg40eyASeUlIH4kczBm4FOvs/1qpWFKQK8XPoaSrJMLkTV2VsriZBFGioIJILAEYi+RMgmYo81LiurEBRr7MNF09GfdeHiUYH+W9a1KSpRchQySSV6bxyhzytRGyLDTcqMVENUK3CdgG0Xcbc2hwfNsNUzeT/SexBGcsv+rmsZiRSBQYyVTNKKKWU88aYH/SQlTN2WrWSSuwILScMeuA+aINxmGxmrXSPBwy++y14HnPEZ5IJdSaPAEK1WG9wSLcqm637nrKwnpgKfeMVLNmGilIrIlYCp+0uw+7wppg2T/WxnFJlKkewiz/eSrpz7IrXhe7H7Tv20/6z43+c6v/3nDr4jXzqkNe971ZAIa139vk9jS/G/sZOMxrfrcW4QzaLvS+m2ctIFisSKSVs7A1uuFESzec1ugGWExp6ZYZ2FrdZH7p6KZ/tk46GnSr6LabXlhd3Tje0MI4FMLr1jxcY91sXslj2HhBTcwHUXjdbqi5b3ghEYdaW41vSOJbcuF8S4GIEvqmW03fBJDF0M8Qvu1rfwr36mDmDlP7xlmCS+NbgbblYxGf2LeeZNtAJrVv7ljaSuqbN+e7ABvEt7vn+dXmvn0t/9Qm8+3p/htsH5WEG/83SLIUAABWUDgg+AQAABAXAJ0BKkAAQAA+YSqORSQioRcMlqhABgS2M72mWzHyxyE6v/Xt0LMlDA22PmA+0D3i/SB/mfRd6jr0APLf9jX90/SfrJXOz8AQHIriBO53V0TRPIZ9P+wL+rXW19ID9jnUvSxha0LFR2bodSZ/I91rAi1W/IRx6DWj+W4B425T1/gnsm0hNXlz/+eTmWzXk0cBM/JDaLVa5besEot1pFkptH+stc+BCQAEtGn82m/OOnxGTbKMRL/bvIsLU7o0AAAA/v6/n4XH9OM4Q2Rk30G9oJQyfjAgf0c5Meqovlr9MuHwThqMrS2nMtffy/x2URiYLK+sej14HE/U7/seYbtd1/4B62tREvOtx1UAHbWGAjmFKz4Ke823h6LDxdxG9uXuDBYYnKa/2dticX6tj+BAYfZ4uVDS3DWV9TTnf0HrpTokHyGJxBWCAZ7RfqLQhGx5w6I6RdFDnJFB9rD5194OiHr/dpLK8o9phV1vx5bLie0u6xQhNXMv1qmO/ZPXC9EdM1V9HArY+c6xG/fzrSc6NH0EYYFwjdrWLoPqwaOv5beE28qfzEWyWZl8//905Vv8mHAVtQiLlTet7j08bJvqjvgzLs/DTZ05GK0HHrNxpEa4sHWik+untRa6yKTrbBLGejOKj9M5qFWTGiGeyqEC3n4JnNN3YJUVUJeVscm1W9fdX1+ejPTf4W+ngeZG0N9kwWm0orvvIyafu8/BjH8oD6uPln5Ah1Dn/FPETufJ3pPSGI2dR2GoYK8tI31AFZ7JQseP+e0MEG5kzGDfApcdqioqrPjKU/kvKO6ZSZdWr0mUZHI+iaK2I+SNSHI1buTqn/1/yNoFAQtCUf8olEOje/Uj6U5F54WK47AfYAJfqGIPIrlaw7tmguidyJWu+6sWcGwRimClM7s6pql1n+l9j/iOV741uAEJz8ILH5NSsxsZiRz2hsT181kqw4oQ9Gmu5SYPrdLRP5JMkl+q96brxwfBy3Gc0uPBL4i/J6wJPKj39BDD29c+ZXtZdCcb3z1CUnZfJ57LBFmd+xebqCD99W69DrsdF9KWAcyaOxmcmf/v1HwHRMx+QDEbLJ0KDTxqB1Ji9xmXSuM+J532O6SIzL6o4ey8l20G3/eC1Qr0BZTW877WQm2cb9fz5pe5+EULfyfhvyxfFDOhK3aNH3D6j8k0pGOtuzczCB005N0SmKX1FyOLw0XJkYha7ZbCyxu3YnSl6++E5IMDZDV+rgQI69Dx3nJnwhtcs0x8reiFIoyyyrx2vaXWtnom5+pBPfFeWgZM8JyaVG0NXaeg5VATqJsr8SfJyTYy+t9tO9YAv53iUL2HUgddLWlcwufy0ioCDcxPYhLvbBygMdxkKU3Ev4jEnrMktfPA0xx7/WJnSKbS77WDId43c42+qMKCdtGIUohmuE7rzlGaVOeG8vDJoXq/78iTJKaK5EF+S4DwHmLMyzrxpxWwp/H9OaFaCyEShyYtIEPA65G4kJ8/VA9OVsf1Musn9H8401PduD8mqcEzJMuXliQwKUBVw8SHPgK6rtlCh/eQ83yM58a9RE/TLatJIpLfXq5oX1/Gcnpy+/5xz3LefwBfFsaDE7FUY1bzvRYrJ7raLCzYK/FLhOdhAPZg+n/ypag/1wGhpyNy0rn9Zm3r43j2Ab4OKWqUhRsWDXeYdvhTbs+1oKu6buy7yOwHyQAAAA==" alt="" draggable="false">法源之杯</span> / <span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">贤者之书</span></div></div><div class="layer"><div class="layer-body">神器【<span class="nm riluo">安琪拉</span><span class="em-need">刚需·胜负手</span>】：<span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">魔道之石</span>（压蓝 + 法强 + 法吸）；次 <span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">聚灵法杖</span> / 吸血书</div></div></section>
+  </div>
+  <main class="flow" id="flow"><button type="button" class="step" role="checkbox" aria-checked="false" data-i="0"><span class="mark" aria-hidden="true"></span><span class="body">开局：先上<span class="nm riluo">亚瑟</span>再打日落海英雄牌；攒够 4 张<span class="nm riluo">安琪拉</span>再上<span class="nm riluo">朵莉亚</span></span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="1"><span class="mark" aria-hidden="true"></span><span class="body">5 人口：<span class="nm riluo">亚瑟</span> <span class="nm riluo">狂铁</span> <span class="nm riluo">米莱狄</span> <span class="nm riluo">安琪拉</span> <span class="nm riluo">亚连</span></span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="2"><span class="mark" aria-hidden="true"></span><span class="body">摆位：<span class="nm riluo">亚瑟</span>·<span class="nm riluo">狂铁</span>前中 / <span class="nm riluo">安琪拉</span>沉底</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="3"><span class="mark" aria-hidden="true"></span><span class="body">第 1 拍：战利品 / 照影，低价拿</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="4"><span class="mark" aria-hidden="true"></span><span class="body">第 2 拍：养精蓄锐<span class="chip chip-zb">质变</span></span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="5"><span class="mark" aria-hidden="true"></span><span class="body">6 人口：<span class="nm riluo">朵莉亚</span>（二排正中）</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="6"><span class="mark" aria-hidden="true"></span><span class="body">第 3 拍：整备系天赋</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="7"><span class="mark" aria-hidden="true"></span><span class="body">7 人口：<span class="nm riluo">雅典娜</span> / <span class="nm dahe">瑶</span>（按来牌）</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="8"><span class="mark" aria-hidden="true"></span><span class="body">第 4 拍：聚沙成塔<span class="chip chip-zb">质变</span></span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="9"><span class="mark" aria-hidden="true"></span><span class="body">8 人口：<span class="nm heluo">钟馗</span> / <span class="nm una">太乙</span></span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="10"><span class="mark" aria-hidden="true"></span><span class="body">第 5 拍：<span class="eq"><img class="ico ico-eq" src="data:image/webp;base64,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" alt="" draggable="false">魔道之石</span><span class="chip chip-zb">质变</span>→<span class="nm riluo">安琪拉</span>，必抢</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="11"><span class="mark" aria-hidden="true"></span><span class="body">第 6 拍：不朽之躯 / 同舟共济</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="12"><span class="mark" aria-hidden="true"></span><span class="body">第 7 拍：共鸣核心<span class="chip chip-zb">质变</span></span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="13"><span class="mark" aria-hidden="true"></span><span class="body">第 8 拍：前仆后继</span></button><button type="button" class="step" role="checkbox" aria-checked="false" data-i="14"><span class="mark" aria-hidden="true"></span><span class="body">决赛：<span class="nm riluo">安琪拉</span>靠真伤柱子 + 双图腾清场；同行多就低价捡漏保前三</span></button></main>
+</div>
+<script>
+(function(){
+  var KEY='wxq.pack.155.checks';
+  var rows=document.querySelectorAll('.step');
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  rows.forEach(function(row,i){
+    var on=!!saved[i];
+    row.classList.toggle('done',on);
+    row.setAttribute('aria-checked',on?'true':'false');
+    function toggle(){
+      var next=!row.classList.contains('done');
+      row.classList.toggle('done',next);
+      row.setAttribute('aria-checked',next?'true':'false');
+      saved[i]=next;
+      try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
+    }
+    row.addEventListener('click',toggle);
+    row.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}
+    });
+  });
+})();
+</script>
+</body>
+</html>

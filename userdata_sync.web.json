@@ -1,0 +1,7 @@
+{
+  "comment": "手机网页版同步阵容库与战绩用的地址。桌面端仍走 UNC \\\\192.168.31.114\\admin_Home1\\我的同步文件\\WXQ_出装_用户数据\\（按 savedAt / 记录 id 合并）。同机脚本 scripts/web_sync_server.py 会提供 /wxq-sync/。不要把用户数据提交进 Git。",
+  "endpoints": [
+    "./wxq-sync/",
+    "http://192.168.31.114:8788/wxq-sync/"
+  ]
+}

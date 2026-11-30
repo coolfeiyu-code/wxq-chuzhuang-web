@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="万象棋助手" />
+  <meta name="theme-color" content="#f4f3f1" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>万象棋全能助手</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="web-icon-192.png" />
+  <script>
+    (function () {
+      try {
+        if (!(window.__TAURI__ || window.__TAURI_INTERNALS__)) {
+          document.documentElement.classList.add("is-web");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="update-overlay" id="update-overlay">
+    <div class="update-card">
+      <div class="update-kicker">自动更新</div>
+      <h2 id="update-title">正在检查最新版…</h2>
+      <p class="update-versions" id="update-versions">正在连接 GitHub</p>
+      <div class="update-track"><div class="update-fill" id="update-fill"></div></div>
+      <p class="update-step" id="update-step">请稍候</p>
+      <div class="update-error" id="update-error" hidden></div>
+      <div class="update-actions" id="update-actions" hidden>
+        <button type="button" class="icon-btn" id="update-continue">先用旧版</button>
+      </div>
+    </div>
+  </div>
+  <div class="app" id="app">
+    <header class="titlebar" data-tauri-drag-region>
+      <div class="title-left" data-tauri-drag-region>
+        <strong>万象棋全能</strong>
+        <span class="ver" id="title-ver">v0.24.4</span>
+        <span class="web-sync" id="web-sync-status" hidden>仅本机</span>
+        <button type="button" class="data-stamp" id="data-stamp" title="查看数据版本、快照日期、备份与回滚">数据刷新时间未知</button>
+      </div>
+      <div class="title-actions">
+        <button type="button" class="icon-orb" id="btn-records" title="我的战绩（累计盈亏、场均盈亏）" aria-label="我的战绩" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="12" width="4" height="9"></rect><rect x="10" y="7" width="4" height="14"></rect><rect x="17" y="3" width="4" height="18"></rect></svg></button>
+        <button type="button" class="icon-btn" id="btn-top" title="未置顶，再点开启" aria-pressed="false">置顶关</button>
+        <button type="button" class="icon-btn" id="btn-snap" title="贴王者万象棋窗边，另一边吸桌面边（自动宽度；无游戏则舒适贴右）">贴边</button>
+        <button type="button" class="icon-btn" id="btn-home" title="返回列表" hidden>返回</button>
+        <button type="button" class="icon-btn danger" id="btn-exit" title="退出">退出</button>
+      </div>
+    </header>
+
+    <div class="ban-row" id="ban-row" role="region" aria-label="先禁阵容">
+      <span class="ban-label">先禁阵容！</span>
+      <div class="ban-chips" id="ban-chips"></div>
+      <button type="button" class="chip ban-reset" id="btn-ban-reset" title="清除禁阵容">重置</button>
+    </div>
+
+        <nav class="tabs" id="tabs" aria-label="主分区">
+      <div class="tab-seg" role="tablist" aria-label="主功能">
+        <button type="button" class="tab tab-openers active" data-tab="openers" role="tab" aria-selected="true"><span class="tab-title">起手</span><span class="tab-sub">开局用</span></button>
+        <button type="button" class="tab tab-mains" data-tab="mains" role="tab" aria-selected="false"><span class="tab-title">大C</span><span class="tab-sub">主输出</span></button>
+        <button type="button" class="tab tab-packs" data-tab="packs" role="tab" aria-selected="false"><span class="tab-title">钻石狂潮</span></button>
+      </div>
+      <div class="font-stepper" role="group" aria-label="字号">
+        <button type="button" class="font-step" id="btn-font-dec" title="字号变小" aria-label="字号变小">−</button>
+        <button type="button" class="font-step" id="btn-font-inc" title="字号变大" aria-label="字号变大">+</button>
+      </div>
+      <button type="button" class="tab tab-quiet" data-tab="changelog">说明</button>
+    </nav>
+
+    <main class="main" id="view-home">
+      <label class="search-wrap">
+        <span class="sr">找英雄</span>
+        <input id="search" type="search" placeholder="找英雄 / 拼音首字母" autocomplete="off" />
+      </label>
+      <div class="list-tools" id="list-tools" hidden>
+        <button type="button" class="chip fav-filter" id="btn-fav-only" title="只看收藏">★ 收藏</button>
+      </div>
+      <div class="chips" id="chips"></div>
+      <details class="tips-panel" id="tips-panel" hidden>
+        <summary class="tips-summary"><span class="tips-title">小技巧</span><span class="tips-caret" aria-hidden="true"></span></summary>
+        <div class="tips-body" id="tips-body"></div>
+      </details>
+      <p class="hint" id="list-hint">点头像看出装；大C 列表下挂 Top3 天赋</p>
+      <div class="hero-grid" id="hero-grid"></div>
+    </main>
+
+    <main class="main detail" id="view-detail" hidden>
+      <div class="hero-head">
+        <button type="button" class="back" id="btn-back">← 返回</button>
+        <img id="detail-portrait" class="detail-portrait" alt="" hidden />
+        <h1 id="detail-name">英雄</h1>
+        <p class="sub" id="detail-sub"></p>
+      </div>
+
+      <section class="block">
+        <h2>① 小件 ⇒ 成品（最优4）</h2>
+        <div class="cards" id="blk-pairs"></div>
+      </section>
+      <section class="block" id="sec-talents" hidden>
+        <h2>② 推荐天赋</h2>
+        <div class="cards" id="blk-talents"></div>
+      </section>
+      <section class="block">
+        <h2 id="arts-title">③ 神器选这些</h2>
+        <div class="cards" id="blk-arts"></div>
+      </section>
+      <p class="foot" id="detail-foot"></p>
+    </main>
+
+
+    <main class="main packs" id="view-packs" hidden>
+      <section class="meta-panel" id="meta-panel-packs">
+        <div id="pack-list-wrap">
+          <div class="packs-head">
+            <div class="packs-head-row">
+              <h1 class="packs-title">钻石狂潮 · 卡包排行</h1>
+              <button type="button" class="packs-update" id="champ-import-btn" title="粘贴 AI 给的阵容文本，或只导装备。装备可以是「英雄：普通 ｜ 特殊」、【英雄】块，或英雄名单独一行、下面两行用 / 分开的首选和备选">智能导入</button>
+              <button type="button" class="packs-update" id="packs-refresh-ranking" title="从 datawxq 刷新钻石狂潮卡包榜（自动选最新版本、最近 7 天、最低 50 场，按前三率排序）">更新榜单</button>
+            </div>
+            <p class="packs-meta" id="packs-meta">近7天 · datawxq</p>
+          </div>
+          <div class="chips packs-cats" id="packs-cats"></div>
+          <p class="hint" id="packs-hint">点卡包看打法</p>
+          <div class="pack-list" id="pack-list"></div>
+        </div>
+        <div id="pack-detail" class="pack-detail" hidden>
+          <button type="button" class="pack-detail-back" id="pack-detail-back">← 返回卡包榜</button>
+          <div class="pack-detail-head">
+            <img id="pack-detail-icon" class="pack-detail-icon" alt="" hidden />
+            <div class="pack-detail-titles">
+              <div class="pack-detail-toprow">
+                <h1 class="packs-title" id="pack-detail-name">卡包</h1>
+                <span class="pack-depth" id="pack-detail-depth"></span>
+              </div>
+              <p class="packs-meta" id="pack-detail-stats"></p>
+              <p class="pack-oneliner" id="pack-detail-oneliner"></p>
+            </div>
+          </div>
+          <div class="pack-detail-body" id="pack-detail-body"></div>
+        </div>
+      </section>
+
+      <section class="meta-panel" id="meta-panel-records" hidden>
+        <div class="packs-head">
+          <div class="packs-head-row">
+            <button type="button" class="pack-detail-back" id="records-back">← 返回卡包榜</button>
+            <h1 class="packs-title">我的战绩</h1>
+          </div>
+          <p class="packs-meta" id="records-meta">按精英 / 大师分别统计累计和场均盈亏</p>
+        </div>
+        <p class="hint" id="records-hint">打开卡包后点第 1 到第 6，再点确定就会记在这里；每条都可以删除</p>
+        <div id="records-list" class="records-list"></div>
+      </section>
+
+    </main>
+
+    <main class="main changelog" id="view-changelog" hidden>
+      <h1 class="cl-title">更新说明</h1>
+      <div id="changelog-list"></div>
+    </main>
+
+
+    <div id="jingxiu-view" class="jingxiu-view" hidden>
+      <div class="jingxiu-bar">
+        <button type="button" class="jingxiu-back" id="jingxiu-back">← 返回</button>
+        <span class="jingxiu-title" id="jingxiu-title">精修</span>
+        <button type="button" class="auction-toggle" id="auction-toggle" aria-pressed="false" title="打开或关闭拍次提醒。默认关闭，上次选择会记住。">
+          <span class="auction-toggle-label">拍次提醒</span>
+          <span class="auction-toggle-track" aria-hidden="true"><span class="auction-toggle-knob"></span></span>
+          <span class="auction-toggle-state" id="auction-toggle-state">关</span>
+        </button>
+        <button type="button" class="auction-scan-btn" id="auction-scan-btn" title="先按 TAB 打开六人界面，再点这里截屏识别；成功一次后下次直接按记住的框继续识别，吃不准才弹出结果">识别</button>
+        <button type="button" class="jingxiu-tool" id="jingxiu-yituli" hidden>一图流</button>
+        <button type="button" class="jingxiu-tool" id="jingxiu-bulk" title="按槽位一次改完：英雄装备、摆位、TIPS、八拍流程">✦ 全量编辑</button>
+        <button type="button" class="jingxiu-tool" id="jingxiu-export" hidden title="把这套导出成【卡包名】【装备】【第 N 拍】的文本，发给 AI 批阅；AI 改完直接粘回「智能导入」就能导回来">导出</button>
+        <select class="jingxiu-tag" id="jingxiu-tag" hidden title="保存时给这一套打一个 tag"></select>
+        <button type="button" class="jingxiu-tool" id="jingxiu-save" hidden>保存</button>
+        <button type="button" class="jingxiu-tool" id="jingxiu-cancel" hidden>取消</button>
+      </div>
+      <div class="opp-lineups" id="opp-lineups" hidden></div>
+      <div class="jingxiu-auction" id="jingxiu-auction" hidden>
+        <div class="jingxiu-tips" id="jingxiu-tips" hidden></div>
+      </div>
+      <p class="jingxiu-status" id="jingxiu-status" hidden>正在打开精修页…</p>
+      <iframe id="jingxiu-frame" class="jingxiu-frame" title="精修卡包" sandbox="allow-scripts allow-same-origin" hidden></iframe>
+      <div id="pack-editor" class="pack-editor" hidden></div>
+    </div>
+
+    <div id="bulk-editor" class="bulk-editor" hidden>
+      <iframe id="bulk-frame" class="bulk-frame" title="全量编辑" sandbox="allow-scripts allow-same-origin"></iframe>
+    </div>
+
+    <div id="yituli-view" class="yituli-view" hidden>
+      <div class="yituli-bar">
+        <button type="button" class="yituli-back" id="yituli-back">← 返回</button>
+        <span class="yituli-title" id="yituli-title">一图流</span>
+        <div class="yituli-zoom" role="group" aria-label="一图流缩放">
+          <button type="button" class="yituli-zoom-btn" id="yituli-zoom-out" title="缩小" aria-label="缩小">−</button>
+          <button type="button" class="yituli-zoom-btn yituli-zoom-fit" id="yituli-zoom-fit" title="按窗口宽度适应" aria-label="适应窗口宽度">适应</button>
+          <button type="button" class="yituli-zoom-btn" id="yituli-zoom-in" title="放大" aria-label="放大">+</button>
+          <span class="yituli-zoom-pct" id="yituli-zoom-pct">100%</span>
+        </div>
+      </div>
+      <div class="yituli-scroll" id="yituli-scroll">
+        <p class="yituli-status" id="yituli-status" hidden>正在打开一图流…</p>
+        <img id="yituli-img" class="yituli-img" alt="" hidden />
+      </div>
+    </div>
+
+    <div class="champ-import" id="champ-import" hidden>
+      <div class="champ-box">
+        <div class="champ-head">
+          <b>智能导入</b>
+          <button type="button" class="champ-close" id="champ-close" title="关闭">×</button>
+        </div>
+        <p class="champ-hint">五种文本都认：① 对局记录模板导出的「卡包：」格式（导入到榜单里那套卡包）；② AI 直接给的【卡包名】【装备】【摆位】【第 N 拍】格式——会新建一套自创卡包，并按官方「第 N 轮拍卖」天赋表逐个核对拍次，名字写错会指出来（例：第 7 拍写「破盾反阵」，实际是「破盾反震」）；③ 只导装备——每行「英雄：普通1 普通2 普通3 ｜ 特殊1 特殊2」，普通装必须 3 件、特殊装 2-3 件；④ 块状装备——每段「【英雄】」下面写「三普通装：…」和「特殊装：…」，括号里的第 5 拍说明会自动忽略；⑤ 英雄名单独一行，下一行用 / 写首选（1-3 件），再下一行用 / 写备选（1-6 件），人和人之间空一行。③④⑤都会写入英雄默认出装并同步全部卡包的同名英雄。</p>
+        <textarea id="champ-text" rows="10" spellcheck="false" placeholder="【卡包名】&#10;逆天改命·孙膑&#10;&#10;【装备】&#10;孙膑：贤者之书 / 魔律之刃 / 符文大剑 / 砂之守卫 ｜ 破阵战芒&#10;&#10;【开局】&#10;逆天改命效果牌给孙膑&#10;&#10;【第 1 拍】&#10;来才&#10;&#10;—— 或只导装备 ——&#10;孙膑：贤者之书 魔律之刃 虚无法杖 ｜ 砂之守卫 符文大剑&#10;&#10;露娜&#10;魔律之刃 / 炽热支配者 / 名刀·司命&#10;月影之力 / 日暮之流 / 符文大剑"></textarea>
+        <div class="champ-acts">
+          <button type="button" class="primary" id="champ-parse">解析并导入</button>
+          <span id="champ-status"></span>
+        </div>
+        <div id="champ-result"></div>
+      </div>
+    </div>
+    <div class="champ-import" id="pack-export" hidden>
+      <div class="champ-box">
+        <div class="champ-head">
+          <b>导出这套流程</b>
+          <button type="button" class="champ-close" id="pack-export-close" title="关闭">×</button>
+        </div>
+        <p class="champ-hint">复制下面这段发给 AI，让它看阵容、装备、每一拍的天赋是否合规；AI 改完的文本原样粘回「智能导入」就能导回来（导回来时会按官方第 N 轮拍卖表逐拍核对）。</p>
+        <textarea id="pack-export-text" rows="13" spellcheck="false"></textarea>
+        <div class="champ-acts">
+          <button type="button" class="primary" id="pack-export-copy">复制</button>
+          <span id="pack-export-status"></span>
+        </div>
+      </div>
+    </div>
+    <div class="opp-scan" id="opp-scan" hidden>
+      <div class="opp-scan-box" role="dialog" aria-modal="true" aria-labelledby="opp-scan-title">
+        <div class="opp-scan-head">
+          <b id="opp-scan-title">识别对手卡包</b>
+          <button type="button" class="opp-scan-close" id="opp-scan-close" title="关闭">×</button>
+        </div>
+        <p class="opp-scan-hint" id="opp-scan-hint">固定按六人 TAB 识别：六行 × 六张英雄卡 + 卡包 + 天赋，全画面自动找卡位，不用再拖框。</p>
+        <div class="opp-scan-stage" id="opp-scan-stage">
+          <img id="opp-scan-img" alt="游戏截图" />
+        </div>
+        <div class="opp-scan-actions">
+          <button type="button" class="primary" id="opp-scan-run">开始识别</button>
+          <span class="opp-scan-status" id="opp-scan-status"></span>
+        </div>
+        <div class="opp-scan-results" id="opp-scan-results"></div>
+      </div>
+    </div>
+    <div class="data-panel" id="data-panel" hidden>
+      <div class="data-box" role="dialog" aria-modal="true" aria-labelledby="data-panel-title">
+        <div class="data-head">
+          <b id="data-panel-title">数据版本</b>
+          <button type="button" class="data-close" id="data-close" title="关闭">×</button>
+        </div>
+        <div id="data-summary" class="data-summary"></div>
+        <div class="data-actions">
+          <button type="button" class="data-btn primary" id="data-check">检查榜单更新</button>
+          <button type="button" class="data-btn" id="data-backup">立即备份</button>
+          <span id="data-status" class="data-status"></span>
+        </div>
+        <div class="data-subtitle">本地备份（自创卡包 + 战绩，最多保留 3 份）</div>
+        <div id="data-backup-list" class="data-backup-list"></div>
+      </div>
+    </div>
+    <div id="match-log" class="match-log" hidden>
+      <div class="match-log-prefs">
+        <div class="match-log-rooms" role="group" aria-label="场次">
+          <button type="button" class="match-log-room" data-room="中级">精英</button>
+          <button type="button" class="match-log-room" data-room="大师">大师</button>
+        </div>
+        <button type="button" class="match-log-stop" id="match-log-firststop" title="本局止损离场，按金额记一局">止损离场</button>
+        <label class="match-log-amount">
+          <span>金额</span>
+          <input id="match-log-amount" type="text" inputmode="decimal" placeholder="赚填正数，亏填负数，持平填0" autocomplete="off" />
+        </label>
+        <button type="button" class="match-log-next" id="match-log-next">记录金额</button>
+      </div>
+      <div class="match-log-extra">
+        <span class="match-log-auto">英雄 <b id="match-log-hero-auto">—</b><span class="match-log-auto-note">自动</span></span>
+        <span class="match-log-toast" id="match-log-toast" hidden></span>
+      </div>
+      <div class="match-log-places-row" id="match-log-places-row" hidden>
+        <div class="match-log-places" id="match-log-places" role="group" aria-label="名次"></div>
+      </div>
+      <div class="match-log-confirm" id="match-log-confirm" hidden>
+        <p class="match-log-confirm-text" id="match-log-confirm-text">确定记下这一局？</p>
+        <div class="match-log-confirm-actions">
+          <button type="button" class="match-log-confirm-ok" id="match-log-confirm-ok">确定</button>
+          <button type="button" class="match-log-confirm-cancel" id="match-log-confirm-cancel">取消</button>
+        </div>
+      </div>
+      <div class="match-log-foot"><button type="button" class="match-log-summary" id="match-log-summary">还没记过</button></div>
+      <div class="match-log-history" id="match-log-history" hidden></div>
+      <div class="match-log-places-compat" id="match-log-places-compat" hidden>
+        <select id="match-log-seat" hidden></select>
+      </div>
+    </div>
+  </div>
+  <script src="src/web_bridge.js"></script>
+  <script src="src/data_bundle.js"></script>
+  <script src="src/cards_full.js"></script>
+<script src="src/pinyin_equips.js"></script>
+  <script src="src/pinyin_search.js"></script>
+  <script src="src/auction_reminders.js"></script>
+  <script src="src/pack_page.js"></script>
+  <script src="src/opp_pack_data.js"></script>
+  <script src="src/pack_counters.js"></script>
+  <script src="src/opp_scan.js"></script>
+  <script src="src/equip_packs_data.js"></script>
+  <script src="src/equip_system.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

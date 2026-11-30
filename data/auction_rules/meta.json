@@ -1,0 +1,9 @@
+{
+  "version": "spec-v1.0",
+  "game": "钻石狂潮",
+  "version_tag": "v1.10.1",
+  "balance": "2026-10-22",
+  "hot_update": true,
+  "ocr_ready": false,
+  "note": "规则表可热更新。本版无 OCR，拍次以用户手动点选为准。后续接入 OCR 时走 aliases + normalizeOcrWords。"
+}

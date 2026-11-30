@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "packs": {
+    "101": {
+      "file": "101-nitian-xuance.html",
+      "title": "逆天改命(百里玄策)"
+    },
+    "103": {
+      "file": "103-nitian-shenmengxi.html",
+      "title": "逆天改命(沈梦溪)"
+    },
+    "104": {
+      "file": "104-nitian-kai.html",
+      "title": "逆天改命(铠)"
+    },
+    "105": {
+      "file": "105-nitian-shouyue.html",
+      "title": "逆天改命(百里守约)"
+    },
+    "107": {
+      "file": "107-nitian-anqila.html",
+      "title": "逆天改命(安琪拉)"
+    },
+    "111": {
+      "file": "111-nitian-zhaoyun.html",
+      "title": "逆天改命(赵云)"
+    },
+    "113": {
+      "file": "113-nitian-diaochan.html",
+      "title": "逆天改命(貂蝉)"
+    },
+    "117": {
+      "file": "117-nitian-jing.html",
+      "title": "逆天改命(镜)"
+    },
+    "119": {
+      "file": "119-nitian-yuji.html",
+      "title": "逆天改命(虞姬)"
+    },
+    "120": {
+      "file": "120-nitian-yunzhongjun.html",
+      "title": "逆天改命(云中君)"
+    },
+    "121": {
+      "file": "121-nitian-xiongling.html",
+      "title": "逆天改命(始祖熊灵)"
+    },
+    "122": {
+      "file": "122-nitian-peiqinhu.html",
+      "title": "逆天改命(裴擒虎)"
+    },
+    "123": {
+      "file": "123-nitian-ake.html",
+      "title": "逆天改命(阿轲)"
+    },
+    "124": {
+      "file": "124-heluo-libai.html",
+      "title": "河洛(李白)"
+    },
+    "125": {
+      "file": "125-heluo-lixin.html",
+      "title": "河洛(李信)"
+    },
+    "126": {
+      "file": "126-riluohai-ailin.html",
+      "title": "日落海(艾琳)",
+      "level": "champion"
+    },
+    "128": {
+      "file": "128-sanfen-zhugeliang.html",
+      "title": "三分(诸葛亮)"
+    },
+    "129": {
+      "file": "129-sanfen-zhenji.html",
+      "title": "三分(甄姬)"
+    },
+    "130": {
+      "file": "130-zhulu-mengya.html",
+      "title": "逐鹿(蒙犽)"
+    },
+    "131": {
+      "file": "131-zhulu-yingzheng.html",
+      "title": "逐鹿(嬴政)"
+    },
+    "132": {
+      "file": "132-zhulu-bianque.html",
+      "title": "逐鹿(扁鹊)"
+    },
+    "134": {
+      "file": "134-dahe-liubang.html",
+      "title": "大河(刘邦)"
+    },
+    "136": {
+      "file": "136-duoqu-zhubajie.html",
+      "title": "夺取(猪八戒)"
+    },
+    "137": {
+      "file": "137-duoqu-sunwukong.html",
+      "title": "夺取(孙悟空)"
+    },
+    "138": {
+      "file": "138-qiyue-qiwu-sanfen.html",
+      "title": "契约·起舞(三分)"
+    },
+    "139": {
+      "file": "139-qiyue-juxiang-zhulu.html",
+      "title": "契约·巨像(逐鹿)"
+    },
+    "140": {
+      "file": "140-qiyue-jianyu-dahe.html",
+      "title": "契约·箭雨(大河)"
+    },
+    "145": {
+      "file": "145-qiyue-xiongmei.html",
+      "title": "契约·兄妹"
+    },
+    "146": {
+      "file": "146-qiyue-dunai-sanfen.html",
+      "title": "契约·毒奶(三分)"
+    },
+    "147": {
+      "file": "147-qiyue-dunai-zhulu.html",
+      "title": "契约·毒奶(逐鹿)"
+    },
+    "148": {
+      "file": "148-qiyue-zhuxing.html",
+      "title": "契约·逐星"
+    },
+    "149": {
+      "file": "149-qiyue-baohe.html",
+      "title": "契约·宝盒"
+    },
+    "150": {
+      "file": "150-qiyue-xuanren.html",
+      "title": "契约·旋刃"
+    },
+    "153": {
+      "file": "153-caogen-kai.html",
+      "title": "草根狂潮(铠)"
+    },
+    "155": {
+      "file": "155-caogen-anqila.html",
+      "title": "草根狂潮(安琪拉)"
+    },
+    "157": {
+      "file": "157-caogen-machao.html",
+      "title": "草根狂潮(马超)"
+    },
+    "158": {
+      "file": "158-caogen-mengtian.html",
+      "title": "草根狂潮(蒙恬)"
+    },
+    "159": {
+      "file": "159-caogen-yuji.html",
+      "title": "草根狂潮(虞姬)"
+    },
+    "160": {
+      "file": "160-caogen-peiqinhu.html",
+      "title": "草根狂潮(裴擒虎)"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+ "_comment": "数据元信息",
+ "version": "0.24.4",
+ "source": {
+  "heroes_equips": "wanxiang-build/data/documents",
+  "builds": "英雄三神装_v261015_gameType2_7天.json",
+  "builds_api_note": "https://api.datatft.com/wzwxq/explore",
+  "hero_talents": "datatft explore filterTargetTypes=talents"
+ },
+ "builds_snapshot": {
+  "game_version": "v261106a",
+  "mode": "万象大赛",
+  "window": "最近7天",
+  "fetched_at": "2026-11-10 15:56"
+ },
+ "counts": {
+  "heroes": 85,
+  "equips": 77,
+  "forge_map_entries": 40,
+  "builds": 85,
+  "forge_reverse": 32
+ },
+ "generated_at": "2026-10-30T02:09:37Z",
+ "notes": "铸造=单件基础装定向铸成普通装；神器=特殊/天赋装备，分栏展示。",
+ "talents_snapshot": {
+  "game_version": "v261106a",
+  "window": "最近7天",
+  "fetched_at": "2026-11-10 15:56",
+  "heroes": 34
+ },
+ "pack_ranking_snapshot": {
+  "game_version": "v261106a",
+  "window": "最近7天",
+  "fetched_at": "2026-11-10 15:55",
+  "packs": 55,
+  "source": "datawxq /rankings/packs?time=7"
+ },
+ "lineup_ranking_snapshot": {
+  "game_version": "v261106a",
+  "window": "最近7天",
+  "fetched_at": "2026-11-10 15:55",
+  "lineups": 30,
+  "gameType": "2",
+  "source": "datawxq /lineups"
+ },
+ "hero_ranking_snapshot": {
+  "game_version": "v261106",
+  "window": "最近7天",
+  "fetched_at": "2026-11-10 15:55",
+  "heroes": 85,
+  "mains": 34,
+  "source": "datawxq /rankings/heroes"
+ },
+ "diamond_builds_snapshot": {
+  "game_version": "v261106a",
+  "window": "最近7天",
+  "fetched_at": "2026-11-10 15:55",
+  "heroes": 33,
+  "with_artifacts": 33,
+  "gameType": "4",
+  "source": "https://api.datatft.com/wzwxq/explore"
+ }
+}
